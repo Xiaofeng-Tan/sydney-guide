@@ -3742,6 +3742,16 @@ mk('map-conf',[
   });
   m.fitBounds(pts.map(function(p){return [p[0],p[1]];}),{padding:[30,30]});
 })();
+
+(function(){
+  function openHash(){
+    var h=location.hash.slice(1); if(!h) return;
+    var el=document.getElementById(h);
+    if(el && el.tagName==='DETAILS'){ el.open=true; el.scrollIntoView({block:'start'}); }
+  }
+  window.addEventListener('hashchange',openHash);
+  window.addEventListener('load',openHash);
+})();
 </script>
 
 </body></html>
