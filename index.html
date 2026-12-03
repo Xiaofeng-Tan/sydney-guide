@@ -747,6 +747,13 @@ svg.leaflet-image-layer.leaflet-interactive path {
   .est{display:inline-block;padding:0 6px;border-radius:4px;font-size:11.5px;background:#fff8c5;color:#7a4f01;margin-left:2px}
   .refs li{font-size:12.5px;margin:2px 0;word-break:break-all}
 </style>
+<style id="foldcss">
+details.fold{margin:12px 0;border:1px solid var(--line);border-radius:10px;background:#fff;padding:6px 14px}
+details.fold>summary{cursor:pointer;font-weight:700;color:var(--brand);font-size:15px;padding:8px 0}
+details.fold>summary::marker{color:var(--brand)}
+details.fold[open]>summary{border-bottom:1px solid var(--line);margin-bottom:8px}
+details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-left:6px}
+</style>
 </head>
 <body>
 <div class="wrap" id="top">
@@ -786,7 +793,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <li><strong>最需要你拍板的：</strong>蓝山去不去（4 种排法）、12/11 动物园缩不缩、12/9 Manly 去不去。见"⏱️ 时间冲突 / 决策清单"。</li>
 <li><strong>钱：</strong>交通周封顶 AUD 50（机场附加费另算）；门票大头是塔龙加 51.30、Scenic World 64、歌剧院导览 50；吃饭人均 20–40。</li>
 <li><strong>两条保命：</strong>防晒（UV 9–11，阴天也晒伤）；退房后第二天查信用卡账单。</li>
-</ul>
+</ul><p style="margin:6px 0 0"><button onclick="document.querySelectorAll('details.fold').forEach(function(d){d.open=!d.open})" style="font-size:13px;padding:6px 12px;border:1px solid #c14545;background:#fff;color:#c14545;border-radius:8px;cursor:pointer">展开 / 收起所有长表</button></p>
+
 </div>
 
 <div class="toc">
@@ -1306,7 +1314,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <tr><td><strong>Kirribilli 民宿</strong></td><td>"窗外就是海港大桥；Milsons Point 坐火车到 Wynyard 3–4 分钟；渡轮几分钟到环形码头"</td><td>"属于北岸，去 ICC 要换乘；民宿服务不稳定"<span class="src"><a href="#r363">[363]</a></span> <a href="https://www.xiaohongshu.com/explore/6a896a1600000000380032dd" rel="noopener nofollow" style="font-size:11px">原帖↗</a></td></tr>
 </table>
 
-<h3 id="s0h4">0h.4 💰 便宜档实测（一个人住，2026 年旺季价格）</h3>
+<details class="fold" id="s0h4"><summary>0h.4 💰 便宜档实测（一个人住，2026 年旺季价格）<span class="hint">点击展开</span></summary>
+
 <table style="font-size:12.5px">
 <tr><th>住宿</th><th>位置</th><th>实测价格</th><th>优点 / 缺点</th></tr>
 <tr><td><strong>YHA Sydney Central</strong>（青旅）</td><td>Central 站步行 5 分钟，出门就是轻轨</td><td><strong>四人间 3 晚 ¥710</strong>（约 ¥237/晚）；<strong>单人间 2 晚 ¥1,884</strong>（约 ¥942/晚）<span class="src"><a href="#r365">[365]</a></span> <a href="https://www.xiaohongshu.com/explore/6953fdd6000000001e03415d" rel="noopener nofollow" style="font-size:11px">原帖↗</a></td><td>✅ 位置、干净、装修新、行李可免费寄存<br>❌ <strong>隔音很差</strong>，走廊开关门、刷卡声都能听见；储物柜放不下行李箱；浅眠慎选 <span class="src"><a href="#r368">[368]</a></span> <a href="https://www.xiaohongshu.com/explore/6a9133df0000000008013810" rel="noopener nofollow" style="font-size:11px">原帖↗</a></td></tr>
@@ -1317,6 +1326,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <tr><td><strong>The Social Hotel</strong>（青旅，Darlinghurst）</td><td>Darlinghurst；到 ICC 步行约 25 分钟</td><td>价格<span class="unv">未核实</span></td><td>✅ 全女寝、床有帘、每天打扫、一客一洗<br>❌ 房间遇到过蟑螂；浴室侧面是玻璃 <span class="src"><a href="#r374">[374]</a></span> <a href="https://www.xiaohongshu.com/explore/6a296f17000000000602223d" rel="noopener nofollow" style="font-size:11px">原帖↗</a></td></tr>
 </table>
 
+</details>
 <h3>0h.5 🚫 避雷清单（都是原作者踩过的，不是传闻）</h3>
 <table style="font-size:12.5px">
 <tr><th>酒店</th><th>具体问题</th></tr>
@@ -1334,7 +1344,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <p style="margin:4px 0 0;font-size:12.5px;color:var(--muted)">⚠️ 所有价格都是作者当时实付，<strong>12 月是旺季，可能贵 30–50%</strong>。订之前按你的日期查一遍。</p>
 </div>
 
-<h3 id="s0h6">0h.6 🏨 更多酒店（价格都是作者实付，按"你可能想订"排）</h3>
+<details class="fold" id="s0h6"><summary>0h.6 🏨 更多酒店（价格都是作者实付，按"你可能想订"排）<span class="hint">点击展开</span></summary>
+
 
 <div class="callout info" style="font-size:13px">
 <strong>这一批来自 8 组关键词，里面有一条真实的市场价格信号</strong>：一位参加 NeurIPS 的人转让 <strong>ibis Sydney World Square 12/6–12/13 七晚双人房，原价 A$1,756</strong>，而"目前网上同等房型同期价格已到 <strong>A$2,674</strong>"<span class="src"><a href="#r414">[414]</a></span> <a href="https://www.xiaohongshu.com/explore/6afc043e0000000014010000" rel="noopener nofollow" style="font-size:11px">原帖↗</a>。折下来<strong>原价约 A$251/晚，现价约 A$382/晚</strong>——这是唯一一个<strong>和你的日期几乎完全重合</strong>的实证价格，可以当 12 月 CBD 经济型酒店的锚。
@@ -1363,6 +1374,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <strong>订 Meriton 的一个具体技巧（作者实测）：</strong>同一房型<strong>官网往往比携程便宜约 ¥100/晚</strong>，而且有 "green rate"、可免费取消；官网按澳币结算，<strong>入住时才刷卡扣款</strong>，汇率风险在你这边。<span class="src"><a href="#r409">[409]</a></span> <a href="https://www.xiaohongshu.com/explore/6ae2b452000000003500c52f" rel="noopener nofollow" style="font-size:11px">原帖↗</a>
 </div>
 
+</details>
 <h3>0h.3 订房前必须确认的 6 件事</h3>
 <ol style="font-size:13px">
 <li><strong>能不能免费取消</strong>：签证没下之前，只订可取消的。</li>
@@ -1373,7 +1385,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <li><strong>是否含早</strong>：澳洲酒店早餐另加通常 AUD 25–45，<strong>不如楼下咖啡馆</strong>（Single O、Paramount 都在步行圈）。</li>
 </ol>
 
-<h3 id="s0h8">0h.8 🏨 更多候选酒店（第二批，16 家）</h3>
+<details class="fold" id="s0h8"><summary>0h.8 🏨 更多候选酒店（第二批，16 家）<span class="hint">点击展开</span></summary>
+
 
 <div class="callout info" style="font-size:13px">
 这批偏<strong>高端、机场、公寓式</strong>，补上前两批没覆盖的。<strong>价格都是作者实付或笔记原话</strong>；标"推广"的是商家或代订帖，我只取事实、不当评价。
@@ -1408,6 +1421,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 </ul>
 </div>
 
+</details>
 <h3 id="s0h9">0h.9 📋 酒店总表：36 家一页看完（按价格从低到高）</h3>
 
 <div class="callout info" style="font-size:13px">
@@ -1646,7 +1660,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
 
 <p style="font-size:12.5px;color:var(--muted)">📌 同时核对到的官网信息（2026/12/1 打开）：澳大利亚博物馆<strong>每天 10:00–17:00、免费、仅 12/25 闭馆</strong> <span class="src"><a href="#r341">[341]</a></span>；Powerhouse Parramatta <strong>每天 10:00–17:00，周五到 21:00，免费</strong>，12/25 闭馆 <span class="src"><a href="#r342">[342]</a></span>。<strong>MCA 官网（2026/12/1）：周二闭馆，周四 10:00–21:00，其余 10:00–17:00</strong>，与攻略一致（门票价仍 <span class="unv">未核实</span>）；Martin Place 市集已在上面的官方活动页核实（12/2 起 11:00–21:15）；The Rocks 集市 12 月具体时段仍 <span class="unv">未核实</span>。</p>
 
-<h3 id="s7bm">🏔️ 蓝山到底值不值得去 · 4 种排法（你选）</h3>
+<details class="fold" id="s7bm"><summary>🏔️ 蓝山到底值不值得去 · 4 种排法（你选）<span class="hint">点击展开</span></summary>
+
 
 <div class="callout info" style="font-size:13px">
 <strong>先给结论，再给方案。</strong>蓝山<strong>核心是免费的</strong>（三姐妹峰、Echo Point 观景台、Lincoln's Rock 悬崖），要花钱的是 Scenic World 的三段缆车/小火车。官网（2026/12/1 打开）：<strong>工作日 10:00–16:00，周末、新州学校假期和公众假期 9:00–17:00</strong> <span class="src"><a href="#r343">[343]</a></span>，<strong>Day Pass 成人 $64 起</strong> <span class="src"><a href="#r344">[344]</a></span>。这一条决定了：<strong>工作日去，必须 10 点前后就到 Scenic World，下午 4 点就关</strong>，所以"上午 11 点以后才出发"的排法基本只剩观景台。
@@ -1814,6 +1829,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 </div>
 
 <!-- ========== 晚间活动 ========== -->
+</details>
 <h2 id="s4x">⑥¾ 🎄 圣诞专题：12/7–12/12 每晚能看什么</h2>
 
 <div class="callout danger" style="font-size:13px">
@@ -2626,7 +2642,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
 </table>
 <p style="font-size:12.5px;color:var(--muted)">📌 <strong>没找到：</strong>Totti's 仍无新笔记；Toby's Estate 只有一次名单提及，<strong>没有评价和价格</strong>；这批也没有 12 月的笔记。</p>
 
-<h3 id="s2s11">2s.11 📸 必去打卡点 · 机位版（又读 32 篇，2026/12/1）</h3>
+<details class="fold" id="s2s11"><summary>2s.11 📸 必去打卡点 · 机位版（又读 32 篇，2026/12/1）<span class="hint">点击展开</span></summary>
+
 
 <div class="callout info" style="font-size:13px">
 <strong>这批只搜景点、不看吃的：</strong>关键词是"必去 打卡""三天行程""拍照 机位""夜景""免费景点""蓝山一日游""渡轮 路线"，<strong>新读到 32 篇</strong>（已读过的不重复）。<strong>笔记里写的开放时间、票价我大多没有官网核实，都标了"笔记写的"；以官网为准。</strong>
@@ -2659,7 +2676,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <p style="margin:4px 0 0;font-size:12.5px;color:var(--muted)">前四条都不花钱；歌剧院内部导览 AUD 50（我已核实）另有价值，但不算"机位"。</p>
 </div>
 
-<h3 id="s2s12">2s.12 🏛️ 免费博物馆 / 12 月圣诞活动 / 观景点（又读 32 篇）</h3>
+<details class="fold" id="s2s12"><summary>2s.12 🏛️ 免费博物馆 / 12 月圣诞活动 / 观景点（又读 32 篇）<span class="hint">点击展开</span></summary>
+
 <div class="callout info" style="font-size:13px"><strong>这一批搜的是</strong>博物馆、观景台、小众街区、岩石区、达令港、圣诞活动、建筑、塔龙加。<strong>开放时间和票价大多是笔记作者写的，我只标"笔记写的"，没有官网核实；和我官网核实过的数字冲突时，下面单独列出来</strong>。</div>
 
 <h4 style="font-size:14px">① 免费又出片的地方（穷游友好）</h4>
@@ -2701,6 +2719,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
 
 <p style="font-size:12.5px;color:var(--muted)">📌 塔龙加的机位补充（笔记）：<strong>长颈鹿观景台 10:00–11:00 光线最好</strong>，10:40 有饲养员讲解，<strong>13:30 长颈鹿喂食（可付费）</strong>；海狮 11:00、飞鸟秀 12:00 / 15:00 <span class="src"><a href="#r338">[338]</a></span> <a href="https://www.xiaohongshu.com/explore/6ae08f8c0000000034023bc7" rel="noopener nofollow" style="font-size:11px">原帖↗</a> <a href="https://www.xiaohongshu.com/explore/6ae08f8c0000000034023bc7" rel="noopener nofollow" style="font-size:11px">原帖↗</a>。你 12/11 是 13:00 进园，<strong>赶不上 10–11 点的光线和 11:00 海狮</strong>，能看 15:00 飞鸟秀。SkyFeast（悉尼塔旋转餐厅）"观光票 29 澳元、<strong>塔上观光只开到 19:00</strong>" <span class="src"><a href="#r339">[339]</a></span> <a href="https://www.xiaohongshu.com/explore/6a3deb630000000015027d31" rel="noopener nofollow" style="font-size:11px">原帖↗</a> <a href="https://www.xiaohongshu.com/explore/6a3deb630000000015027d31" rel="noopener nofollow" style="font-size:11px">原帖↗</a>，你每天 20:00 才散场，<strong>赶不上</strong>。</p>
 
+</details>
+</details>
 <h2 id="s2t">②⅞¾ 🗺️ 景点总表（54 处，按区域分组）</h2>
 
 <div class="callout info" style="font-size:13px">
@@ -2788,7 +2808,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
 
 <p style="font-size:12.5px;color:var(--muted)">📌 <strong>表中"时间未核实"的，都是官网拒绝访问或页面只有 JS 渲染</strong>（我 2026/12/2 逐个试过）：Cadman's Cottage、Rocks Discovery Museum、Susannah Place、新州图书馆、Hyde Park Barracks、谊园、Luna Park、Featherdale。要去之前先搜官网或打电话。</p>
 
-<h3 id="s2s13">2s.13 🏛️ 博物馆 / 教堂 / 海岸线（又读 35 篇，含 3 条与旧说法冲突）</h3>
+<details class="fold" id="s2s13"><summary>2s.13 🏛️ 博物馆 / 教堂 / 海岸线（又读 35 篇，含 3 条与旧说法冲突）<span class="hint">点击展开</span></summary>
+
 
 <div class="callout danger" style="font-size:13px">
 <strong>先说三处我改掉的错误：</strong>
@@ -2827,6 +2848,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <li>前面 TRS 退税的要求（满 AUD 300、要英文税务发票）以官方 TRS 说明为准，笔记里的"花茶不能退税"是单篇说法，我没核实。</li>
 </ul>
 
+</details>
 <h3 id="s2t2">2t.6 景点怎么拼：8 个半日块（按"走得动"排，不是按地图排）</h3>
 
 <div class="callout ok" style="font-size:13px">
@@ -2858,7 +2880,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <p style="margin:4px 0 0;font-size:12.5px;color:var(--muted)">⚠️ 这只是一个"能装下"的组合，<strong>不代表每块都要去</strong>；每天至少留 1 小时余量，poster 那天留 1.5 小时。</p>
 </div>
 
-<h2 id="s2s14">②⅞⅞ 🌊 海边专题：悉尼 100 多个海滩，你只需要这 17 个</h2>
+<details class="fold" id="s2s14"><summary>②⅞⅞ 🌊 海边专题：悉尼 100 多个海滩，你只需要这 17 个<span class="hint">点击展开</span></summary>
+
 
 <div class="callout danger" style="font-size:13px">
 <strong>先讲最重要的一条（多篇一致）：阴天别去海滩。</strong>一位作者原话："悉尼大部分主要景点都跟海有关，海的颜色需要阳光映衬，阴天必然不好看"<span class="src"><a href="#r416">[416]</a></span> <a href="https://www.xiaohongshu.com/explore/68a322ac000000001d0080c8" rel="noopener nofollow" style="font-size:11px">原帖↗</a>。<strong>阴天就改去博物馆、QVB 或咖啡馆</strong>——这不是挑剔，是海的颜色真的会变成灰的。
@@ -2868,6 +2891,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <strong>🧭 你不下水，所以选海的标准不是"能不能游"，而是：</strong>① 有没有悬崖步道；② 能不能看日落；③ 人多不多；④ 交通是否一次公交/渡轮直达。按这四条，<strong>最值得的是 Manly、Bondi、Watsons Bay 一线、Coogee、Balmoral</strong>。
 </div>
 
+</details>
 <h3>2s14.1 市区一次交通可达的海滩</h3>
 <table style="font-size:12.5px">
 <tr><th>海滩</th><th>交通</th><th>特点（笔记写的）</th><th>适合你吗</th></tr>
@@ -2920,6 +2944,10 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <div class="callout info" style="font-size:13px">
 这一节只做一件事：<strong>把同一个景点的正面和负面评价并列</strong>，你自己判断值不值。都是 2025–2026 年的个人体验，不是官方数据。<strong>每条后面都能点开原帖。</strong>
 </div>
+
+<div style="margin:8px 0 4px;font-size:13px;color:#57606a">🗺️ 2s.15 的 19 个景点：<strong>拖动能移动、滚轮缩放、点标记看收费和位置</strong>（坐标为示意）</div>
+<div id="map-s15" class="lmap" style="height:460px"></div>
+<div style="margin:0 0 8px;font-size:12px;color:#57606a">🟢 值得专门去 · 🟡 顺路 / 看条件 · 🔴 可以跳过</div>
 
 <table style="font-size:12.5px">
 <tr><th>景点</th><th>✅ 好评</th><th>❌ 差评 / 劝退</th><th>我的结论</th></tr>
@@ -2984,8 +3012,10 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <strong>🎯 如果按这个排序压缩你的行程：</strong>必去六项里，<strong>植物园、歌剧院对岸、Manly、Watsons Bay</strong> 都能塞进现有安排；<strong>塔龙加</strong>是你 12/11 的取舍核心；<strong>美术馆</strong>已经排在 12/9 晚。真正需要你决定的是：<strong>蓝山要不要占掉一天</strong>——这是唯一"差评和好评几乎五五开"的地方。
 </div>
 
-id="s2g">📷 景点图集（32 张，全部为 Wikimedia Commons 免费授权）</h2>
+<details class="fold" id="s2g"><summary>📷 景点图集（32 张，全部为 Wikimedia Commons 免费授权）<span class="hint">点击展开</span></summary>
+
 <div class="callout info" style="font-size:13px"><strong>怎么用：</strong>出发前扫一眼，现场对照。<strong>每张都标了作者和许可</strong>，可点"原图"看大图。人像已筛过：<strong>没有可辨识的正面人像</strong>，远景里的小人无法识别。<strong>圣玛丽大教堂、悉尼塔等少数图是建筑/街景</strong>，不是我拍的。</div>
+</details>
 <h3>港湾核心（Circular Quay / The Rocks / CBD）</h3>
 <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:10px">
 <figure style="margin:0"><img src="img/wiki-opera.jpg" style="width:100%;height:180px;object-fit:cover;border-radius:8px" alt="悉尼歌剧院"><figcaption style="font-size:12px;color:#57606a;line-height:1.5">悉尼歌剧院<br><span style="color:#8c959f;font-size:11px">图：Dietmar Rabich · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_3054.jpg" rel="noopener nofollow">原图</a></span></figcaption></figure>
@@ -3031,7 +3061,8 @@ id="s2g">📷 景点图集（32 张，全部为 Wikimedia Commons 免费授权�
 <figure style="margin:0"><img src="img/wiki-wildlife.jpg" style="width:100%;height:180px;object-fit:cover;border-radius:8px" alt="WILD LIFE 动物园"><figcaption style="font-size:12px;color:#57606a;line-height:1.5">WILD LIFE 动物园<br><span style="color:#8c959f;font-size:11px">图：Ank Kumar · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Penguins_-_WILD_LIFE_Sydney_Zoo_(Ank_Kumar)_04.jpg" rel="noopener nofollow">原图</a></span></figcaption></figure>
 </div>
 
-<h3 id="s2g2">📷 景点图集（续）：海滩、徒步、博物馆再加 21 张</h3>
+<details class="fold" id="s2g2"><summary>📷 景点图集（续）：海滩、徒步、博物馆再加 21 张<span class="hint">点击展开</span></summary>
+
 <div class="callout info" style="font-size:13px"><strong>同样全部来自 Wikimedia Commons 的免费授权图</strong>，逐张标注作者和许可。<strong>有可辨识人像的 4 张（婚礼蛋糕岩、Lincoln's Rock、Leura、Milk Beach）我已经删掉</strong>，没有用在攻略里。</div>
 <h4 style="font-size:14px">东区海滩（续）</h4>
 <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:10px">
@@ -3064,6 +3095,7 @@ id="s2g">📷 景点图集（32 张，全部为 Wikimedia Commons 免费授权�
 <figure style="margin:0"><img src="img/wiki-harbourbridge2.jpg" style="width:100%;height:180px;object-fit:cover;border-radius:8px" alt="大桥步行道"><figcaption style="font-size:12px;color:#57606a;line-height:1.5">大桥步行道<br><span style="color:#8c959f;font-size:11px">图：Chris Olszewski · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Pedestrian_walkway,_Sydney_Harbour_Bridge,_2026,_03.jpg" rel="noopener nofollow">原图</a></span></figcaption></figure>
 </div>
 
+</details>
 <h3 id="s2t8">2t.8 另外 5 处（开放日很挑，按需选）</h3>
 
 <div class="callout info" style="font-size:13px">
@@ -3678,6 +3710,38 @@ mk('map-conf',[
   [-33.8595,151.2085,'<b>⑦ The Rocks</b><br>周五 / 周末集市'],
   [-33.8568,151.2153,'<b>⑧ 歌剧院</b><br>导览 / 演出']
 ], true);
+
+// 2s.15 交互地图
+(function(){
+  var pts=[
+    [-33.8568,151.2153,'<b>悉尼歌剧院</b><br>💰 外观免费；导览 AUD 50/55；演出 A$80+（未核实）<br>📍 Bennelong Point，Circular Quay 步行 5–10 分钟<br>🏁 值得','#1a7f37'],
+    [-33.8587,151.2047,'<b>天文台山</b><br>💰 山上免费；天文台馆免费（周四–日 12:00–19:30）<br>📍 Millers Point，Circular Quay 步行约 15 分钟，坡多<br>🏁 看条件','#bf8700'],
+    [-33.861,151.21,'<b>Circular Quay 站台</b><br>💰 免费<br>📍 火车/轻轨/渡轮枢纽，歌剧院旁<br>🏁 顺路','#bf8700'],
+    [-33.8433,151.2413,'<b>塔龙加动物园</b><br>💰 网上 51.30 / 现场 57；渡轮 7.35<br>📍 Bradleys Head Rd, Mosman；F2 渡轮约 12 分钟<br>🏁 值得','#1a7f37'],
+    [-33.732,150.312,'<b>蓝山三姐妹峰</b><br>💰 三姐妹峰免费；Scenic World 64 起<br>📍 Katoomba；Central 约 2 小时 + 686 公交<br>🏁 可跳过（非徒步者）','#cf222e'],
+    [-33.8555,151.2115,'<b>出海观鲸</b><br>💰 帖子写 A$77–135（未核实）<br>📍 Circular Quay / Darling Harbour 出发；12 月非季<br>🏁 可跳过','#cf222e'],
+    [-34.671,150.855,'<b>Kiama</b><br>💰 Opal 刷卡<br>📍 Central 单程 2–2.5 小时；周末需转车<br>🏁 可跳过','#cf222e'],
+    [-33.8908,151.2743,'<b>Bondi Beach</b><br>💰 免费；Icebergs 泳池 A$10（未核实）<br>📍 Bondi Junction 转 333/380<br>🏁 看条件（要晴天）','#bf8700'],
+    [-33.796,151.287,'<b>Manly Beach</b><br>💰 免费；F1 渡轮 9.20<br>📍 Circular Quay 3 号码头，22–30 分钟<br>🏁 值得','#1a7f37'],
+    [-33.8433,151.281,'<b>Watsons Bay</b><br>💰 免费；F9 渡轮 7.35<br>📍 Circular Quay 2 号码头，20–25 分钟<br>🏁 值得','#1a7f37'],
+    [-33.8718,151.2068,'<b>QVB</b><br>💰 免费<br>📍 455 George St，Town Hall 站<br>🏁 顺路','#bf8700'],
+    [-33.873,151.199,'<b>达令港</b><br>💰 免费<br>📍 ICC 步行 5 分钟；轻轨 Convention Centre<br>🏁 顺路','#bf8700'],
+    [-33.8704,151.2089,'<b>悉尼塔</b><br>💰 29 起；Skywalk 99 起<br>📍 100 Market St，Westfield 4 楼<br>🏁 看条件（晴天+白天）','#bf8700'],
+    [-33.8475,151.21,'<b>Luna Park</b><br>💰 入园免费；项目 15 起（未核实）<br>📍 Milsons Point；F4 渡轮或火车<br>🏁 看条件（周一二三 Lite）','#bf8700'],
+    [-33.8642,151.2166,'<b>皇家植物园</b><br>💰 免费<br>📍 Mrs Macquaries Rd；12 月 7:00–20:00<br>🏁 值得','#1a7f37'],
+    [-33.8595,151.208,'<b>The Rocks</b><br>💰 免费；博物馆免费 10:00–17:00<br>📍 Circular Quay 西侧；周六集市<br>🏁 顺路','#bf8700'],
+    [-33.8688,151.2173,'<b>新州美术馆</b><br>💰 常设展免费<br>📍 Art Gallery Rd；周三到 22:00<br>🏁 值得','#1a7f37'],
+    [-33.847,151.171,'<b>Cockatoo 岛</b><br>💰 免费上岛；渡轮另计<br>📍 F3/F8 渡轮 10–20 分钟<br>🏁 顺路','#bf8700'],
+    [-33.849,151.216,'<b>Kirribilli</b><br>💰 免费<br>📍 Milsons Point 站 / Kirribilli 码头<br>🏁 顺路','#bf8760'],
+  ];
+  var m=L.map('map-s15',{scrollWheelZoom:false});
+  L.tileLayer(_tl,{attribution:_at,maxZoom:18}).addTo(m);
+  pts.forEach(function(p,i){
+    var ic=L.divIcon({className:'',html:'<div style="background:'+p[3]+';color:#fff;width:24px;height:24px;border-radius:50%;text-align:center;line-height:24px;font-weight:700;font-size:11px;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)">'+(i+1)+'</div>',iconSize:[24,24],iconAnchor:[12,12]});
+    L.marker([p[0],p[1]],{icon:ic}).addTo(m).bindPopup(p[2]);
+  });
+  m.fitBounds(pts.map(function(p){return [p[0],p[1]];}),{padding:[30,30]});
+})();
 </script>
 
 </body></html>
