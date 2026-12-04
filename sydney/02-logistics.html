@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>02 · 航班、住宿与交通预算 · 悉尼攻略</title><link rel="stylesheet" href="assets/guide.css"><script src="assets/leaflet.js"></script></head><body><main class="wrap" id="top"><nav class="page-nav" aria-label="章节导航"><a href="../index.html">← 行程与目录</a><button type="button" id="read-all" aria-expanded="true">收起本章详情</button></nav><section class="guide-chapter"><h2 id="guide-logistics">02 · 航班、住宿与交通预算</h2><p class="chapter-lead">先查已订行程和剩余预算；出门前再看机场、酒店和交通。</p><nav class="topic-menu" aria-label="本章主题"><a href="#topic-guide-logistics-1">查航班与住宿</a><a href="#topic-guide-logistics-2">还剩多少住宿预算？</a><a href="#topic-guide-logistics-3">在地图上定位</a><a href="#topic-guide-logistics-4">怎么乘车？</a><a href="#topic-guide-logistics-5">怎么付款与退税？</a></nav><details class="topic" id="topic-guide-logistics-1" open><summary><strong>查航班与住宿</strong><small>抵达、入住、退房与返程</small></summary>
+<h3 id="s0">02.1 · 已订航班与住宿</h3>
+<p>以下时间来自已确认的预订，均为当地时间。</p>
+<h4>02.1.1 · 航班</h4>
+<table><tr><th>日期</th><th>航段</th><th>时间</th></tr>
+<tr><td>12/7 周一</td><td>抵达悉尼</td><td>09:25 落地</td></tr>
+<tr><td>12/12 周六</td><td>从悉尼 T1 返程</td><td>21:25 起飞</td></tr>
+</table>
+<h4>02.1.2 · 悉尼住宿 · 1 间，4 晚</h4>
+<p>悉尼住宿已订，公开页不展示具体住址和订单明细。</p>
+<p><strong>12/7（周一）14:00–23:00 入住；12/11（周五）09:30–10:00 退房。</strong>这笔订单覆盖 12/7、8、9、10 日四晚，不含 12/11 晚。</p>
+<h4>02.1.3 · 退房和返程是两天</h4>
+<ul><li><strong>12/11：</strong>退房后 10:30 开线上会；会议地点和当晚住宿尚未确认。</li>
+<li><strong>12/12：</strong>白天取好行李，建议 18:25 前到悉尼 T1，为 21:25 起飞预留 3 小时。这是出行建议，不是航司的值机截止时间。</li></ul>
+
+<h4>实际出行：行李、会场和退房后的会议</h4>
+
+<ul><li><strong>12/7 落地：</strong>上午到、14:00 起才可入住。先向前台确认能否寄存大件行李；去 ICC 可搭 L1 到 Exhibition Centre 再步行。领证后按<a href="01-days.html#day-1">首日海港路线</a>游览，晚上回酒店正式入住。</li>
+<li><strong>12/11 退房：</strong>最晚 10:00 退房，10:30 开线上会。先问能否延退；如不能，确认大堂能否开会、有无 Wi-Fi 和电源，以及行李最晚几点取。前台可直接问：<span lang="en">Could I leave my bags here after check-out and use the lobby for a 10:30 meeting?</span></li>
+<li><strong>12/12 去机场：</strong>先确认当天的行李领取地点，不能默认前一晚退房后酒店还能保管。取完行李再去 T1，建议 18:25 前到；如办退税，把小票和商品放在方便出示的位置。</li></ul>
+</details>
+<details open class="topic" id="topic-guide-logistics-2"><summary><strong>还剩多少住宿预算？</strong><small>已付机票、四晚房费及 12/11 晚余额</small></summary>
+<h3 id="s0b">02.3 · 机票与住宿预算</h3>
+<ul id="budgetnote">
+<li><strong>预算：</strong>¥15,000，仅含机票与住宿。</li>
+<li><strong>机票：</strong>¥3,090 + ¥6,369 = ¥9,459.00。</li>
+<li><strong>悉尼四晚住宿：</strong>已付 ¥4,758.02，其中已含税 ¥441.05。</li>
+<li><strong>已订合计：</strong>¥14,217.02。</li>
+<li><strong>剩余预算：</strong>¥782.98。12/11 晚住宿尚未计入，该晚含税总价不超过此金额即可。</li>
+<li><strong>预算之外：</strong>签证费可报销，单独记账；当地交通、餐饮和门票也不计入。</li>
+</ul>
+
+</details>
+<details open class="topic" id="topic-guide-logistics-3"><summary><strong>在地图上定位</strong><small>酒店、机场及景点的相对位置</small></summary>
+<section id="trip-atlas" aria-label="景点、酒店与机场地图">
+<h3>景点、酒店与机场总图</h3>
+<p>🔵 景点与步道　🟣 酒店　🟠 机场。默认看悉尼市区；可缩放、点击标记，或按地区选点。步道标入口或代表点，街区标中心，不代表导航路线。公开版住宿仅标区域。</p>
+<label>定位地点 <select id="atlas-place" style="max-width:100%"><option value="">请选择（114 个地点）</option><optgroup label="酒店"><option value="0">悉尼内西区住宿（Haberfield 区域示意）</option></optgroup><optgroup label="机场"><option value="1">悉尼金斯福德·史密斯机场 SYD · 国际 T1</option></optgroup><optgroup label="市中心与海港"><option value="2">悉尼歌剧院 Sydney Opera House（前广场／导览）</option><option value="3">海港大桥 Harbour Bridge 东侧人行道</option><option value="4">BridgeMuseum / Pylon Lookout 桥塔</option><option value="5">BridgeClimb 攀桥集合处</option><option value="6">Circular Quay 环形码头／观鲸出发区</option><option value="7">The Rocks 岩石区集市／Jolly 夜市片区</option><option value="8">MCA 当代艺术馆</option><option value="9">Cadman&#x27;s Cottage</option><option value="10">The Rocks Discovery Museum</option><option value="11">Susannah Place Museum</option><option value="12">Sydney Observatory 天文台山</option><option value="13">Barangaroo Reserve</option><option value="14">皇家植物园 Royal Botanic Garden</option><option value="15">麦考利夫人椅 Mrs Macquarie’s Chair</option><option value="16">新州美术馆 Art Gallery of NSW</option><option value="17">新州图书馆 State Library of NSW</option><option value="18">海德公园 Hyde Park</option><option value="19">圣玛丽大教堂 St Mary’s Cathedral</option><option value="20">澳大利亚博物馆 Australian Museum</option><option value="21">Hyde Park Barracks 海德公园兵营</option><option value="22">悉尼博物馆 Museum of Sydney</option><option value="23">悉尼塔 Sydney Tower Eye</option><option value="24">QVB 维多利亚女王大厦</option><option value="25">悉尼市政厅 Town Hall</option><option value="26">圣安德鲁教堂 St Andrew’s Cathedral</option><option value="27">Angel Place 鸟笼巷</option><option value="28">Pitt Street Mall 圣诞灯廊</option><option value="29">Martin Place 圣诞树／市集</option><option value="30">Justice &amp; Police Museum</option><option value="31">Fort Denison 丹尼森堡</option></optgroup><optgroup label="达令港与内城区"><option value="32">ICC Sydney 会场</option><option value="33">Darling Harbour 达令港／Cockle Bay 木栈道</option><option value="34">海事博物馆 Australian National Maritime Museum</option><option value="35">SEA LIFE Sydney Aquarium 水族馆</option><option value="36">WILD LIFE Sydney Zoo</option><option value="37">Madame Tussauds 悉尼杜莎夫人蜡像馆</option><option value="38">Sydney Fish Market 新鱼市场（Blackwattle Bay）</option><option value="39">谊园 Chinese Garden of Friendship</option><option value="40">Powerhouse Ultimo（旧馆，见开放说明）</option><option value="41">Paddy’s Markets Haymarket</option><option value="42">唐人街 Dixon Street 夜市</option><option value="43">Darling Square</option><option value="44">Steam Mill Lane</option><option value="45">白兔美术馆 White Rabbit Gallery</option><option value="46">UTS 周泽荣博士大楼 Dr Chau Chak Wing Building</option><option value="47">One Central Park 垂直花园</option><option value="48">悉尼大学主楼 The Quadrangle</option><option value="49">Newtown · King Street</option><option value="50">Paddington · 周六集市</option><option value="51">Surry Hills · Crown Street</option><option value="52">Elizabeth Bay House</option><option value="53">Centennial Park · Moonlight Cinema</option></optgroup><optgroup label="东区海岸与南部"><option value="54">Bondi Beach 邦迪海滩</option><option value="55">Bondi 海岸观景点／Bondi to Coogee 步道</option><option value="56">Bondi Icebergs 泳池</option><option value="57">Tamarama Beach</option><option value="58">Bronte Beach</option><option value="59">Waverley Cemetery</option><option value="60">Clovelly Beach</option><option value="61">Gordons Bay</option><option value="62">Coogee Beach</option><option value="63">Wylie’s Baths</option><option value="64">Watsons Bay 码头</option><option value="65">Camp Cove</option><option value="66">South Head Heritage Trail／Hornby Lighthouse</option><option value="67">The Gap / Gap Park</option><option value="68">Diamond Bay Cliff Walk</option><option value="69">Dudley Page Reserve</option><option value="70">Nielsen Park／Shark Beach</option><option value="71">Hermitage Foreshore Track 南端</option><option value="72">Milk Beach</option><option value="73">Rose Bay 轮渡码头</option><option value="74">Little Bay Beach</option><option value="75">La Perouse 拉彼鲁兹</option><option value="76">Brighton-Le-Sands Beach</option></optgroup><optgroup label="北岸与北部海滩"><option value="77">Manly Beach／The Corso</option><option value="78">Manly Wharf 曼利码头</option><option value="79">Shelly Beach</option><option value="80">North Head／Fairfax Walk</option><option value="81">Spit Bridge · Manly Scenic Walkway 起点</option><option value="82">Taronga Zoo 塔龙加动物园</option><option value="83">Balmoral Beach</option><option value="84">Chowder Bay</option><option value="85">Bradleys Head</option><option value="86">Cremorne Point 码头／拍照点</option><option value="87">Mosman Bay 码头</option><option value="88">Kirribilli · Broughton Street Lookout</option><option value="89">Milson Park · 蓝花楹街区</option><option value="90">Luna Park 月神公园</option><option value="91">Wendy Whiteley’s Secret Garden</option><option value="92">Chinamans Beach</option><option value="93">Freshwater Beach</option><option value="94">Narrabeen Lagoon</option><option value="95">Mona Vale Beach</option><option value="96">Avalon Beach</option></optgroup><optgroup label="岛屿、西区、蓝山与南海岸"><option value="97">Cockatoo Island 鹦鹉岛</option><option value="98">Powerhouse Parramatta 新馆</option><option value="99">Featherdale Wildlife Park</option><option value="100">Katoomba 卡通巴车站</option><option value="101">Echo Point／蓝山三姐妹峰／Three Sisters Walk</option><option value="102">Giant Stairway 巨人阶梯</option><option value="103">Scenic World</option><option value="104">Leura 小镇</option><option value="105">Lincoln’s Rock</option><option value="106">Grand Canyon Track · Evans Lookout</option><option value="107">Royal National Park · Bundeena 步道入口</option><option value="108">Wedding Cake Rock 婚礼蛋糕岩</option><option value="109">Figure Eight Pools 八字池</option><option value="110">Bald Hill Lookout</option><option value="111">Kiama Blowhole 喷水洞</option><option value="112">Gerringong 小镇</option><option value="113">Minnamurra 河口</option></optgroup></select></label>
+<button type="button" id="atlas-city">悉尼市区</button> <button type="button" id="atlas-all">显示全部</button>
+<div id="atlas-map" class="lmap" style="height:clamp(340px,60vh,570px);margin-top:8px" aria-label="交互式地点总图"></div>
+<p><a id="atlas-external" href="https://www.openstreetmap.org/#map=11/-33.87/151.20" target="_blank" rel="noopener">用 OpenStreetMap 查看</a> · <a href="04-sights.html#s2t">按区域阅读景点介绍</a></p>
+</section>
+
+</details>
+<details open class="topic" id="topic-guide-logistics-4"><summary><strong>怎么乘车？</strong><small>每日交通、票价与当地开销</small></summary>
+<h3 id="s2a">02.2 · 悉尼交通与车费</h3>
+
+<div class="callout ok">
+<strong>🎫 悉尼公共交通（Transport NSW 官网核实）：</strong>
+<ul style="margin:4px 0">
+<li>信用卡、Apple Pay、Google Pay 直接<strong>拍卡进出站</strong>，票价和封顶跟 Opal 卡一样 <span class="src"><a href="10-sources.html#r13">[13]</a></span>，<strong>不用另外买 Opal 卡</strong>。全程用同一张卡 / 同一部手机</li>
+<li><strong>每日封顶：周一到周四 AUD 19.30；周五、周六、周日 AUD 9.65；每周封顶 AUD 50</strong>（Opal 周从周一 4:00 算起）<span class="src"><a href="10-sources.html#r13">[13]</a></span></li>
+<li><strong>机场站附加费 AUD 18.61/次，不计入每日 / 每周封顶</strong>，它自己另有每周封顶 AUD 37.75 <span class="src"><a href="10-sources.html#r14">[14]</a></span></li>
+<li><strong>高峰时段只在周一到周四</strong>：6:30–10:00、15:00–19:00。其他时间火车 / 公交 / 轻轨 / 地铁<strong>打 7 折</strong>；<strong>渡轮没有非高峰折扣</strong> <span class="src"><a href="10-sources.html#r15">[15]</a></span></li>
+<li>机场到 CBD 的出租车试行一口价 AUD 60 <span class="src"><a href="10-sources.html#r14">[14]</a></span></li>
+</ul>
+</div>
+
+<h4>02.2.1 · 每日交通（时间和票价用官方 Trip Planner 查的，用的是 11 月初的样本日期，12 月时刻表还没上线）[21]</h4>
+<table style="font-size:13px">
+<tr><th>Day</th><th>路段</th><th>方式 / 时间</th><th>票价（AUD）</th></tr>
+<tr><td>到达日</td><td>国际机场 → Wynyard / Circular Quay / Museum</td><td>火车 约 21 / 22 / 16 分钟</td><td>高峰 23.99 / 非高峰 22.37（含附加费）<span class="src"><a href="10-sources.html#r16">[16]</a></span></td></tr>
+<tr><td>D2</td><td>Bondi Junction → Bondi Beach</td><td>333 路（A 站台，约 14 分钟，约 6 分钟一班）或 380 路（B 站台，约 12 分钟）</td><td>非高峰 2.31 <span class="src"><a href="10-sources.html#r16">[16]</a></span></td></tr>
+<tr><td>D2</td><td>Coogee → 市区</td><td>374 路直达 Central（约 26 分钟）；或 370 路到 Randwick 换 <strong>L2 轻轨</strong></td><td>3–8km 公交 高峰 4.49 / 非高峰 3.14 <span class="src"><a href="10-sources.html#r13">[13]</a></span></td></tr>
+<tr><td>D3</td><td>Central → Katoomba</td><td>蓝山线 约 1h53–2h02；<strong>工作日约每小时一班</strong></td><td>高峰 10.66 / 非高峰 7.46 <span class="src"><a href="10-sources.html#r16">[16]</a></span></td></tr>
+<tr><td>D3</td><td>Katoomba → Echo Point</td><td>686 路 约 8 分钟（约 20 分钟一班），或步行约 33 分钟</td><td>非高峰 2.31 <span class="src"><a href="10-sources.html#r16">[16]</a></span></td></tr>
+<tr><td>D4</td><td>Wynyard → Spit Bridge</td><td><strong>173X</strong>（A 站台）到 Spit West Reserve，约 19–24 分钟</td><td>3–8km 公交 <span class="src"><a href="10-sources.html#r16">[16]</a></span></td></tr>
+<tr><td>D4</td><td>Manly → Circular Quay</td><td>F1 渡轮 <strong>22 分钟（Emerald 快船）到 30 分钟（Freshwater 大船）</strong>；<strong>Manly Fast Ferry 现在也接入 Opal，票价跟 F1 一样</strong>，约 20 分钟</td><td>9.20 <span class="src"><a href="10-sources.html#r16">[16]</a></span><span class="src"><a href="10-sources.html#r17">[17]</a></span></td></tr>
+<tr><td>D5</td><td>Circular Quay → 塔龙加</td><td>F2，4 号码头，约 12 分钟，30 分钟一班</td><td>7.35 <span class="src"><a href="10-sources.html#r18">[18]</a></span></td></tr>
+<tr><td>D5</td><td>Circular Quay → Watsons Bay</td><td>F9，2 号码头 B 侧，约 23 分钟</td><td>7.35 <span class="src"><a href="10-sources.html#r16">[16]</a></span></td></tr>
+<tr><td>（可选）</td><td>Cronulla → Bundeena（皇家国家公园）</td><td>Cronulla Ferries 约 29 分钟，大约半小时一班</td><td>9.40，<strong>不收 Opal</strong>，船上付现金或刷卡 <span class="src"><a href="10-sources.html#r19">[19]</a></span></td></tr>
+</table>
+
+<div style="margin:10px 0;padding:8px 12px;background:#e8f4f8;border-left:3px solid #17a2b8;border-radius:4px;font-size:13px">
+<b>📊 当地花费预算（AUD，不含机票、酒店、签证）</b>
+<table style="font-size:12px;border-collapse:collapse;width:100%;margin-top:6px">
+<tr style="background:#d1ecf1"><th style="padding:4px;border:1px solid #aaa">Day</th><th style="padding:4px;border:1px solid #aaa">交通（按官方票价算）</th><th style="padding:4px;border:1px solid #aaa">门票（核实）</th><th style="padding:4px;border:1px solid #aaa">餐饮 <span class="est">估算</span></th></tr>
+<tr><td style="padding:4px;border:1px solid #ddd">1 · 12/7 一</td><td style="padding:4px;border:1px solid #ddd">~27（含机场附加费）</td><td style="padding:4px;border:1px solid #ddd">50 + 可选 39.95</td><td style="padding:4px;border:1px solid #ddd">40–60</td></tr>
+<tr><td style="padding:4px;border:1px solid #ddd">2 · 12/8 二</td><td style="padding:4px;border:1px solid #ddd">~11</td><td style="padding:4px;border:1px solid #ddd">0</td><td style="padding:4px;border:1px solid #ddd">40–60</td></tr>
+<tr><td style="padding:4px;border:1px solid #ddd">3 · 12/9 三</td><td style="padding:4px;border:1px solid #ddd">19.30（封顶）</td><td style="padding:4px;border:1px solid #ddd">可选 64</td><td style="padding:4px;border:1px solid #ddd">35–55</td></tr>
+<tr><td style="padding:4px;border:1px solid #ddd">4 · 12/10 四</td><td style="padding:4px;border:1px solid #ddd">~13</td><td style="padding:4px;border:1px solid #ddd">0</td><td style="padding:4px;border:1px solid #ddd">40–60（Harry's 肉派 ~15.30）<span class="src"><a href="10-sources.html#r43">[43]</a></span></td></tr>
+<tr><td style="padding:4px;border:1px solid #ddd">5 · 12/11 五</td><td style="padding:4px;border:1px solid #ddd">9.65（封顶）</td><td style="padding:4px;border:1px solid #ddd">51.30</td><td style="padding:4px;border:1px solid #ddd">40–55（Doyles 外带 24.90）<span class="src"><a href="10-sources.html#r44">[44]</a></span></td></tr>
+<tr><td style="padding:4px;border:1px solid #ddd">6 · 12/12 六</td><td style="padding:4px;border:1px solid #ddd">22.37</td><td style="padding:4px;border:1px solid #ddd">0</td><td style="padding:4px;border:1px solid #ddd">15–30</td></tr>
+</table>
+<div style="font-size:11.5px;color:#555;margin-top:4px">
+💡 <b>每周封顶很划算：</b>12/7（周一）到 12/12（周六）在同一个 Opal 周里。附加费以外的车费加起来约 AUD 65，<strong>超过每周封顶 AUD 50，所以最多只扣 50</strong>，再加两次机场附加费 37.22，共约 <b>AUD 87</b> <span class="src"><a href="10-sources.html#r13">[13]</a></span><span class="src"><a href="10-sources.html#r14">[14]</a></span>。12/6（周日）属于上一个 Opal 周，另算。<br>
+📦 <b>合计：</b>交通约 87 + 门票 101–205 + 餐饮 <span class="est">估算</span> 250–380 ≈ <b>AUD 440–700 ≈ ¥2,050–3,300</b>。澳洲<strong>一般不用给小费</strong> <span class="src"><a href="10-sources.html#r50">[50]</a></span>
+</div>
+</div>
+
+<!-- ========== 徒步 ========== -->
+
+</details>
+<details open class="topic" id="topic-guide-logistics-5"><summary><strong>怎么付款与退税？</strong><small>银行卡分工、退税条件</small></summary>
+<h3 id="s2">02.4 · 付款与退税</h3>
+
+<div class="callout ok">
+<strong>✅ 2026/10/1 起，eftpos、Mastercard、Visa 的借记卡、预付卡、信用卡刷卡都不能再收附加费</strong>（澳洲央行决定）<span class="src"><a href="10-sources.html#r11">[11]</a></span>。上一版说的"刷卡加收 1–2%"已经过时，删掉了。<br>
+⚠️ 但餐厅<strong>周末 / 公众假期附加费</strong>还可以收，只是菜单上必须写明"[星期几] 加收 [百分之几]"，字体不能比价格小 <span class="src"><a href="10-sources.html#r12">[12]</a></span>。常见比例<span class="unv">未核实</span>，<strong>点菜前看菜单底部</strong>。
+</div>
+
+<h4>02.4.1 · 卡分工</h4>
+<table>
+<tr><th>卡</th><th>用在哪</th><th>备注</th></tr>
+<tr><td><strong>澳元子账户 + 借记卡</strong></td><td>日常消费、拍卡坐车</td><td>出发前在 App 里先换 AUD 100 试试能不能从澳元余额扣款；发卡行 的具体规则<span class="unv">未核实</span></td></tr>
+<tr><td><strong>ZA Card</strong></td><td>备用</td><td>ZA 支不支持 AUD <span class="unv">未核实</span>，先在 App 里确认</td></tr>
+<tr><td>信用卡</td><td>酒店押金、大额消费</td><td>—</td></tr>
+</table>
+<ul>
+<li>POS 机问用 AUD 还是 HKD 付，<strong>选 AUD</strong>（DCC 动态货币转换要多付汇率差，美西那次已经验证过）</li>
+<li>⚠️ ZA / 银行 的验证短信会发到 HK 号码：<strong>开漫游，或者出发前一次把钱换够</strong></li>
+<li>YHA 不收现金 <span class="src"><a href="10-sources.html#r6">[6]</a></span>，带少量 AUD 现金应急就够</li>
+</ul>
+
+<div class="callout info">
+<strong>💸 离境退税 TRS（澳洲边境局官网）</strong> <span class="src"><a href="10-sources.html#r8">[8]</a></span>：
+<ul style="margin:4px 0">
+<li><strong>同一个商户（同一个 ABN）合计满 AUD 300（含 GST）</strong>，离境前 <strong>60 天内</strong>买的</li>
+<li>要有<strong>英文的纸质税务发票</strong>；商品可能要求随身带着，供检查</li>
+<li>在机场 TRS 柜台当面办，<strong>最晚起飞前 30 分钟</strong>；<strong>排队可能超过 90 分钟</strong></li>
+<li>可以退到银行卡（<strong>银联也行</strong>）或澳洲账户，约 60 天内到账；用 <strong>TRS App</strong> 提前填好资料</li>
+</ul>
+</div>
+
+<!-- ========== 签证 + 行前 ========== -->
+</details>
+
+<details open class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#trip-atlas">地点总图</a> · <a href="#s0">已订航班与住宿</a> · <a href="#s2a">悉尼交通与车费</a> · <a href="#s0b">机票与住宿预算</a> · <a href="#s2">付款与退税</a></p></details>
+
+<p><a href="../index.html#top">← 返回行程速览</a></p></section><nav class="page-nav page-tail" aria-label="相邻章节"><a href="01-days.html">← 01 · 每日行程与会议</a> <a href="03-arrival.html">03 · 行前准备与澳洲入境 →</a></nav></main><script src="assets/reader.js"></script><script src="assets/atlas.js"></script><script src="assets/route-maps.js"></script></body></html>
