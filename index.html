@@ -62,6 +62,10 @@
   .hotel{background:#fff9f4;border:1px solid #e8c9a8;border-radius:8px;padding:10px 14px;margin:8px 0;font-size:14px}
   .hotel strong{color:var(--brand)}
 .review-photo{margin:8px 0 0;max-width:210px}.review-photo img{display:block;width:100%;height:auto;border-radius:4px}.review-photo figcaption{font-size:11px;line-height:1.4;margin-top:3px;color:#57606a}
+
+.date-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:8px}.date-grid a{padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}.date-grid b,.date-grid span{display:block}.date-grid b{color:var(--brand)}.date-grid span{font-size:14px}.quick-links{display:flex;flex-wrap:wrap;gap:8px 18px}.quick-note{border-left:3px solid var(--warn);padding-left:12px}.intro-notes summary,.day-context summary,details.day>summary{cursor:pointer;font-weight:600}.reading-bar{display:none}.reader .reading-bar{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1100;padding:6px 10px;background:var(--bg);border-bottom:1px solid var(--line)}.reading-bar button{cursor:pointer;padding:5px 10px}.reader.on-home .reading-bar>a{visibility:hidden}.reader:not(.on-home) :is(#quick-home,.toc,.intro-notes){display:none}.reader:not(.full-guide) .guide-chapter:not(.active){display:none}.reader [id]{scroll-margin-top:54px}.reader .guide-chapter>h2{margin-top:16px}.reader .day{padding:10px 14px}.guide-chapter select{max-width:100%}.table-pan{max-width:100%;overflow-x:auto}.table-pan:focus-visible{outline:2px solid var(--brand2)}
+@media(max-width:720px){.wrap{padding:15px 12px 45px}.guide-chapter .table-pan table{min-width:540px}.guide-chapter .table-pan th,.guide-chapter .table-pan td{font-size:14px;padding:7px}.review-photo{min-width:125px}}
+@media print{.reader .guide-chapter:not(.active){display:block!important}.reading-bar{display:none!important}.table-pan{overflow:visible}.wrap{max-width:none}}
 </style>
 <style>
 /* required styles */
@@ -761,8 +765,27 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <header>
   <h1>🐨 悉尼 · NeurIPS 2026 参会 + 游玩 · 12/7–12/12</h1>
   <div class="subtitle">12/7（周一）到悉尼 → 会场 ICC Sydney（Darling Harbour）→ 12/12（周六）返程 · 4 场 poster + 1 次线上会议 · 白天玩、晚上也排满</div>
-  <div class="meta">参照美西模板 · 2026/12/1 更新（机票、每日安排、时间冲突清单） · 每个数字后面的 <span class="src">[n]</span> 对应文末来源</div>
 </header>
+<section id="quick-home" aria-label="行程速览">
+<h2>六天怎么玩</h2><p>先选日期看当天路线，再按需查地图或订单。</p>
+<div class="date-grid"><a href="#day-1"><b>12/7 周一</b><span>抵达悉尼｜植物园、歌剧院、码头日落</span></a><a href="#day-2"><b>12/8 周二</b><span>邦迪至库吉海岸步道｜17:00 海报</span></a><a href="#day-3"><b>12/9 周三</b><span>曼利渡轮与海边步道｜17:00 海报、晚间美术馆</span></a><a href="#day-4"><b>12/10 周四</b><span>ICC 会场与达令港｜10:00 必到、17:00 海报</span></a><a href="#day-5"><b>12/11 周五</b><span>上午退房、10:30 线上会｜动物园与夜市</span></a><a href="#day-6"><b>12/12 周六</b><span>周六集市｜18:25 前到 T1，21:25 起飞</span></a></div>
+<p class="quick-links"><a href="#guide-sights">景点地图</a><a href="#s0">航班与酒店</a><a href="#s0b">机酒预算</a><a href="#s15q">每天吃什么</a><a href="#s17">紧急求助</a></p>
+<p class="quick-note"><strong>还需确认：</strong>12/11 晚住宿。已订四晚到周五上午，周六晚上才飞。</p>
+</section>
+<nav class="toc" aria-label="目录"><strong>📑 目录</strong>
+<ol>
+<li><a href="#guide-days">01 · 每日行程与会议</a></li>
+<li><a href="#guide-logistics">02 · 航班、住宿与交通预算</a></li>
+<li><a href="#guide-arrival">03 · 行前准备与澳洲入境</a></li>
+<li><a href="#guide-sights">04 · 悉尼景点：地图、门票与口碑</a></li>
+<li><a href="#guide-outdoors">05 · 海滩、徒步与蓝山</a></li>
+<li><a href="#guide-night">06 · 悉尼夜游与圣诞活动</a></li>
+<li><a href="#guide-food">07 · 悉尼美食：餐厅、菜单与价格</a></li>
+<li><a href="#guide-background">08 · 景点图集与背景知识</a></li>
+<li><a href="#guide-safety">09 · 安全、风险与紧急求助</a></li>
+<li><a href="#refs">10 · 资料来源</a></li>
+</ol></nav>
+<details class="intro-notes"><summary>出发前待办、实用提醒与资料说明</summary>
 
 <div class="callout info" style="font-size:13.5px">
 <strong>📏 怎么读这份攻略：</strong>
@@ -794,28 +817,18 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li><strong>最需要你拍板的：</strong>蓝山去不去（4 种排法）、12/11 动物园缩不缩、12/9 Manly 去不去。<br>见"⏱️ 时间冲突 / 决策清单"。</li>
 <li><strong>钱：</strong>交通周封顶 AUD 50（机场附加费另算）；<br>门票大头是塔龙加 51.30、Scenic World 64、歌剧院导览 50；<br>吃饭人均 20–40。</li>
 <li><strong>两条保命：</strong>防晒（UV 9–11，阴天也晒伤）；<br>退房后第二天查信用卡账单。</li>
-</ul><p style="margin:6px 0 0"><button onclick="document.querySelectorAll('details.fold').forEach(function(d){d.open=!d.open})" style="font-size:13px;padding:6px 12px;border:1px solid #c14545;background:#fff;color:#c14545;border-radius:8px;cursor:pointer">展开 / 收起所有长表</button></p>
+</ul>
 
 </div>
 
-<nav class="toc" aria-label="目录"><strong>📑 目录</strong>
-<ol>
-<li><a href="#guide-days">01 · 每日行程与会议</a></li>
-<li><a href="#guide-logistics">02 · 航班、住宿与交通预算</a></li>
-<li><a href="#guide-arrival">03 · 行前准备与澳洲入境</a></li>
-<li><a href="#guide-sights">04 · 悉尼景点：地图、门票与口碑</a></li>
-<li><a href="#guide-outdoors">05 · 海滩、徒步与蓝山</a></li>
-<li><a href="#guide-night">06 · 悉尼夜游与圣诞活动</a></li>
-<li><a href="#guide-food">07 · 悉尼美食：餐厅、菜单与价格</a></li>
-<li><a href="#guide-background">08 · 景点图集与背景知识</a></li>
-<li><a href="#guide-safety">09 · 安全、风险与紧急求助</a></li>
-<li><a href="#refs">10 · 资料来源</a></li>
-</ol></nav>
+</details>
 
-<h2 id="guide-days">01 · 每日行程与会议</h2>
+
+<div class="reading-bar"><a href="#top">← 行程速览 / 目录</a><button type="button" id="read-all">阅读完整攻略</button></div>
+<section class="guide-chapter"><h2 id="guide-days">01 · 每日行程与会议</h2>
 <p class="chapter-nav"><a href="#s7">12/7–12/12 每日安排</a> · <a href="#s4c">NeurIPS 会场与日程</a> · <a href="#s7d">时间冲突与取舍</a></p>
 
-<h3 id="s7">01.1 · 12/7–12/12 每日安排</h3>
+<h3 id="s7">01.1 · 12/7–12/12 每日安排</h3><details class="day-context"><summary>会场地图与排法说明</summary>
 
 <div class="callout" style="font-size:12.5px;background:#f6f8fa;border-left-color:#8250df"><strong>📌 本章怎么来的：</strong>这是<strong>把已核实的营业时间、票价、交通时刻拼成的时间表</strong>，本身不引入新数据——<strong>每个点的依据都在 03（门票）、05（交通）、08（景点总表）、24（晚间活动）里带 [N] 编号</strong>。标<span class="est">估算</span>的是按距离和班次推的时间，<strong>不是官方时刻表</strong>。</div>
 
@@ -837,8 +850,8 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </div>
 
 
-<div class="day">
-<h5 id="day-1">01.1.1.1 · Day 1 · 12/7 周一 · 抵达悉尼，沿海港逛到日落</h5>
+</details>
+<details class="day" id="day-1"><summary>12/7 周一 · 抵达悉尼｜植物园、歌剧院、码头日落</summary>
 <p>机场 → 酒店放行李 → Darling Square 午餐、ICC 领证 → 皇家植物园 → 麦考利夫人椅 → 歌剧院 → 环形码头。晚上回酒店正式入住，下午不折返。</p>
 <div id="map-d1" class="lmap" style="height:330px"></div>
 <ul>
@@ -851,11 +864,9 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li><span class="time">18:30–20:15</span> 在<strong>环形码头或 The Rocks</strong> 吃晚饭，约 19:50 回到码头水边看日落。若入境或领证耽搁，下午跳过夫人椅，直接去歌剧院和码头。</li>
 <li><span class="time">约 20:30</span> 取行李、回酒店办入住，预留交通时间；订单的入住截止是 <strong>23:00</strong>。</li>
 </ul>
-</div>
+</details>
 
-<div class="day">
-
-<h5>01.1.1.2 · Day 2 · 12/8 周二 · 🌊 Bondi→Coogee + 17:00 首场 Poster（#S3410）</h5>
+<details class="day" id="day-2"><summary>12/8 周二 · 邦迪至库吉海岸步道｜17:00 海报</summary>
 
 <div style="margin:6px 0 4px;font-size:13px;color:#57606a">🗺️ Day 2 路线：Bondi → Coogee 海岸步道 + 傍晚会场（坐标为示意）</div>
 <div id="map-d2" class="lmap" style="height:330px"></div>
@@ -876,10 +887,9 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li><span class="time">20:15</span> 🌃 走到 <strong>Darling Harbour</strong>：圣诞灯饰 + Cockle Bay。<strong>烟花日期我没核实</strong>，别当承诺 <span class="src"><a href="#r71">[71]</a></span></li>
 <li><span class="time">21:00</span> 🍜 晚饭：Haymarket，<strong>Chat Thai</strong> 周一到周四到 22:00 <span class="src"><a href="#r45">[45]</a></span>；或者中医大的 <strong>Chinese Noodle Restaurant</strong>（160 Thomas St，羊肉拉面，便宜，开到很晚）<span class="src"><a href="#r57">[57]</a></span></li>
 </ul>
-</div>
+</details>
 
-<div class="day">
-<h5>01.1.1.3 · Day 3 · 12/9 周三 · ⛴️ Manly 渡轮 + 海边步道 + 17:00 Poster（#S3211）+ 美术馆夜场</h5>
+<details class="day" id="day-3"><summary>12/9 周三 · 曼利渡轮与海边步道｜17:00 海报、晚间美术馆</summary>
 
 <div style="margin:6px 0 4px;font-size:13px;color:#57606a">🗺️ Day 3 路线：Manly 渡轮 + 海边 + 会场 + 美术馆夜场（坐标为示意）</div>
 <div id="map-d3" class="lmap" style="height:330px"></div>
@@ -898,10 +908,9 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li><span class="time">22:10</span> 🍢 夜宵向：唐人街一带——<strong>Chat Thai</strong> 周三到 22:00 <span class="src"><a href="#r45">[45]</a></span>，或 <strong>Chinese Noodle Restaurant</strong> 开到很晚 <span class="src"><a href="#r57">[57]</a></span></li>
 </ul>
 <div class="budget-box">💡 周三交通费封顶 AUD 19.30，Manly 来回渡轮加轻轨不会超 <span class="src"><a href="#r13">[13]</a></span>。</div>
-</div>
+</details>
 
-<div class="day">
-<h5>01.1.1.4 · Day 4 · 12/10 周四 · 🎓 上午 10:00 必到（#S2918）+ 场馆附近 + 傍晚 Poster（#S601）</h5>
+<details class="day" id="day-4"><summary>12/10 周四 · ICC 会场与达令港｜10:00 必到、17:00 海报</summary>
 
 <div style="margin:6px 0 4px;font-size:13px;color:#57606a">🗺️ Day 4 路线：只在场馆附近（上午 10:00 必到）（坐标为示意）</div>
 <div id="map-d4" class="lmap" style="height:330px"></div>
@@ -915,10 +924,9 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li><span class="time">20:20</span> 🍽️ 晚饭：The Rocks。<strong>当代艺术馆 MCA 周四开到 21:00</strong>（现在要买票、成人价<span class="unv">未核实</span>）<span class="src"><a href="#r26">[26]</a></span>，从 ICC 走过去约 25 分钟，<strong>赶得上就看 40 分钟，赶不上就别硬赶</strong></li>
 <li><span class="time">21:00</span> 🎄 Martin Place 灯光秀（20:00–24:00，每 15 分钟一场）<span class="src"><a href="#r32">[32]</a></span>，最后再看一眼歌剧院夜景</li>
 </ul>
-</div>
+</details>
 
-<div class="day">
-<h5>01.1.1.5 · Day 5 · 12/11 周五 · 💻 10:30 会议 + 🏨 退房（今天没房了）+ 🦘 动物园 + 夜宿问题</h5>
+<details class="day" id="day-5"><summary>12/11 周五 · 上午退房、10:30 线上会｜动物园与夜市</summary>
 
 <div style="margin:6px 0 4px;font-size:13px;color:#57606a">🗺️ Day 5 路线：酒店退房 → 会议 → 动物园 → 夜市 → 今晚住哪？（坐标为示意）</div>
 <div id="map-d5" class="lmap" style="height:330px"></div>
@@ -951,11 +959,9 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li><span class="time">21:00</span> 🍽️ 加餐：<strong>Chat Thai 周五到凌晨 2:00</strong><span class="src"><a href="#r45">[45]</a></span></li>
 <li><span class="time">22:00</span> 🛏️ <strong>回今晚的住处</strong>——如果是续订 住处，<strong>今天就不用退房</strong>；如果换了机场附近的酒店，<strong>现在就过去</strong>（约 6.5 km）</li>
 </ul>
-</div>
+</details>
 
-<div class="day">
-
-<h5>01.1.1.6 · Day 6 · 12/12 周六 · 🛍️ 上午集市 + 晚间返程</h5>
+<details class="day" id="day-6"><summary>12/12 周六 · 周六集市｜18:25 前到 T1，21:25 起飞</summary>
 
 <div style="margin:6px 0 4px;font-size:13px;color:#57606a">🗺️ Day 6 路线：寄存行李 → 植物园 → The Rocks 集市 → 取行李 → 机场 T1（坐标为示意）</div>
 <div id="map-d6" class="lmap" style="height:330px"></div>
@@ -980,7 +986,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li>💸 有满 AUD 300 的购物要去 <strong>TRS 退税</strong>：最晚起飞前 30 分钟，<strong>排队可能超过 90 分钟</strong><span class="src"><a href="#r8">[8]</a></span> → <strong>再提前 30 分钟到</strong></li>
 <li><span class="time">21:25</span> ✈️ <strong>起飞</strong>：SYD T1（下一程见自己的行程单）</li>
 </ul>
-</div>
+</details>
 
 <div class="callout info">
 <strong>🏔️ 蓝山怎么办：</strong>如果四场 poster 都要守，<strong>蓝山塞不进去</strong>——单程火车约 2 小时（Central→Katoomba 1h53–2h02）<span class="src"><a href="#r16">[16]</a></span>，回来最早 18:30，赶不上 17:00 的场。<br>
@@ -1056,8 +1062,8 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </table>
 
 <p style="font-size:12.5px;color:var(--muted)">📌 同时核对到的官网信息（2026/12/1 打开）：澳大利亚博物馆<strong>每天 10:00–17:00、免费、仅 12/25 闭馆</strong> <span class="src"><a href="#r322">[322]</a></span>；<br>Powerhouse Parramatta <strong>每天 10:00–17:00，周五到 21:00，免费</strong>，12/25 闭馆 <span class="src"><a href="#r323">[323]</a></span>。<br><strong>MCA 官网（2026/12/1）：周二闭馆，周四 10:00–21:00，其余 10:00–17:00</strong>，与攻略一致（门票价仍 <span class="unv">未核实</span>）；<br>Martin Place 市集已在上面的官方活动页核实（12/2 起 11:00–21:15）；<br>The Rocks 集市 12 月具体时段仍 <span class="unv">未核实</span>。</p>
-
-<h2 id="guide-logistics">02 · 航班、住宿与交通预算</h2>
+<p><a href="#top">← 返回行程速览</a></p></section>
+<section class="guide-chapter"><h2 id="guide-logistics">02 · 航班、住宿与交通预算</h2>
 <p class="chapter-nav"><a href="#trip-atlas">地点总图</a> · <a href="#s0">已订航班与住宿</a> · <a href="#s2a">悉尼交通与车费</a> · <a href="#s0b">机票与住宿预算</a> · <a href="#s2">付款与退税</a></p>
 
 <section id="trip-atlas" aria-label="景点、酒店与机场地图">
@@ -1171,8 +1177,8 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </div>
 
 <!-- ========== 签证 + 行前 ========== -->
-
-<h2 id="guide-arrival">03 · 行前准备与澳洲入境</h2>
+<p><a href="#top">← 返回行程速览</a></p></section>
+<section class="guide-chapter"><h2 id="guide-arrival">03 · 行前准备与澳洲入境</h2>
 <p class="chapter-nav"><a href="#s3">签证与行前准备</a> · <a href="#s5">悉尼入境与生物安检</a> · <a href="#s5b">行前与在途检查清单</a></p>
 
 <h3 id="s3">03.1 · 签证与行前准备</h3>
@@ -1367,8 +1373,8 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </table>
 
 <div class="callout danger" style="font-size:13px"><strong>⚠️ 最容易被忽略的一条：</strong>你 12/8 周二、12/9 周三晚上都要去会场，<strong>但 MCA 周二闭馆、天文台周一到周三关门</strong>——这两个"晚上顺路"的想法都不成立。能晚上去的只有：<strong>新州美术馆（周三到 22:00）、Martin Place 灯光、QVB（周四到 21:00）</strong>。</div>
-
-<h2 id="guide-sights">04 · 悉尼景点：地图、门票与口碑</h2>
+<p><a href="#top">← 返回行程速览</a></p></section>
+<section class="guide-chapter"><h2 id="guide-sights">04 · 悉尼景点：地图、门票与口碑</h2>
 <div id="sights-explorer">
 <p>从地图选景点：紫色有好评、差评和照片，蓝色有票价与游览时间。点标记或从列表选点，即可在地图下方查看；街区和步道标代表位置。</p>
 <label>区域 <select id="sights-area"><option value="">全部区域</option></select></label>
@@ -2006,8 +2012,8 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </ul>
 
 <!-- ========== 小红书吃的 ========== -->
-
-<h2 id="guide-outdoors">05 · 海滩、徒步与蓝山</h2>
+<p><a href="#top">← 返回行程速览</a></p></section>
+<section class="guide-chapter"><h2 id="guide-outdoors">05 · 海滩、徒步与蓝山</h2>
 <p class="chapter-nav"><a href="#s2s14">海滩与日落点</a> · <a href="#s2h">徒步路线与关闭信息</a> · <a href="#s7bm">蓝山的四种排法</a></p>
 
 <details class="fold" id="s2s14"><summary>05.1 · 海滩与日落点<span class="hint">点击展开</span></summary>
@@ -2132,8 +2138,8 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <p style="margin:4px 0 0;font-size:12.5px;color:var(--muted)">📌 火车票价：笔记写单程约 <strong>7.46 澳元</strong>、686 公交约 <strong>2.19 澳元</strong> <span class="src"><a href="#r300">[300]</a></span>，<span class="unv">未核实</span>；用 Opal 刷卡，周一至周四日封顶 AUD 19.30，你在蓝山这天不会超。Scenic World 缆车最后乘坐时间笔记写 15:40 <span class="src"><a href="#r300">[300]</a></span>，<span class="unv">未核实</span>。</p>
 </div>
 </details>
-
-<h2 id="guide-night">06 · 悉尼夜游与圣诞活动</h2>
+<p><a href="#top">← 返回行程速览</a></p></section>
+<section class="guide-chapter"><h2 id="guide-night">06 · 悉尼夜游与圣诞活动</h2>
 <p class="chapter-nav"><a href="#s4x">圣诞灯光、市集与演出</a> · <a href="#s4b">20:00 以后的活动</a></p>
 
 <details class="fold" id="s4x"><summary>06.1 · 圣诞灯光、市集与演出<span class="hint">点击展开</span></summary>
@@ -2207,8 +2213,8 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </div>
 
 <!-- ========== 特色饮食 ========== -->
-
-<h2 id="guide-food">07 · 悉尼美食：餐厅、菜单与价格</h2>
+<p><a href="#top">← 返回行程速览</a></p></section>
+<section class="guide-chapter"><h2 id="guide-food">07 · 悉尼美食：餐厅、菜单与价格</h2>
 <p class="chapter-nav"><a href="#s15">吃什么、去哪吃</a> · <a href="#s15o">官网菜单价与每日用餐建议</a></p>
 
 <h3 id="s15">07.1 · 吃什么、去哪吃</h3>
@@ -2613,8 +2619,8 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 
 <!-- ========== 小红书·热门景点 ========== -->
 </details>
-
-<h2 id="guide-background">08 · 景点图集与背景知识</h2>
+<p><a href="#top">← 返回行程速览</a></p></section>
+<section class="guide-chapter"><h2 id="guide-background">08 · 景点图集与背景知识</h2>
 <p class="chapter-nav"><a href="#s2g">城市地标图集</a> · <a href="#s2g2">海滩、步道与博物馆图集</a> · <a href="#s3k">自然、文化与旅行常识</a></p>
 
 <details class="fold" id="s2g"><summary>08.1 · 城市地标图集<span class="hint">点击展开</span></summary>
@@ -2819,8 +2825,8 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li><strong>买原住民艺术品要认来源。</strong>标 <strong>"Indigenous-owned" / "Aboriginal-owned"</strong> 或带 <strong>ICIP</strong>（ Indigenous Cultural and Intellectual Property）说明的，钱才真正回到社区；The Rocks 周六集市有这类摊位。</li>
 </ul>
 <p style="font-size:12.5px;color:var(--muted)">📌 9.16–9.18 是常识性整理，<strong>没有逐条官网来源</strong>；具体规定以现场标识和主办方说明为准。</p>
-
-<h2 id="guide-safety">09 · 安全、风险与紧急求助</h2>
+<p><a href="#top">← 返回行程速览</a></p></section>
+<section class="guide-chapter"><h2 id="guide-safety">09 · 安全、风险与紧急求助</h2>
 <p class="chapter-nav"><a href="#s16s">治安、天气与户外风险</a> · <a href="#s17">紧急电话与应对办法</a></p>
 
 <details class="fold" id="s16s"><summary>09.1 · 治安、天气与户外风险<span class="hint">点击展开</span></summary>
@@ -2940,8 +2946,8 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 
 <!-- ========== 真人体验 ========== -->
 </details>
-
-<h2 id="refs">10 · 资料来源</h2>
+<p><a href="#top">← 返回行程速览</a></p></section>
+<section class="guide-chapter"><h2 id="refs">10 · 资料来源</h2>
 <ol class="refs">
 <li id="r1">Home Affairs · Visitor 600 Tourist stream (outside Australia)（页面更新于 2026/7/1）· https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas</li>
 <li id="r2">Home Affairs · Visa Pricing Estimator（600-29B）· https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator</li>
@@ -3378,7 +3384,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li id="r433">小红书 · 《悉尼12月免费活动✨圣诞节和跨年超好玩》· 悉尼去哪玩鸭～ · 11-24 澳大利亚 · https://www.xiaohongshu.com/explore/6b042d37000000002a03a6d2</li>
 <li id="r434">小红书 · 《🇦🇺悉尼|2026年圣诞节25个集市全攻略》· 小羊聊澳洲 · 2小时前 澳大利亚 · https://www.xiaohongshu.com/explore/6b11415d000000000202d18e</li>
 </ol>
-
+<p><a href="#top">← 返回行程速览</a></p></section>
 <div class="footer">
 <a href="#top">⬆ 回到顶部</a><br>
 📝 悉尼攻略 v3 · 2026/10/31 · 数据都标了来源，查不到的标"未核实" · 祝旅途愉快 🐨
@@ -3386,6 +3392,35 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 
 </div>
 
+<script>
+(function(){
+  const body=document.body, bar=document.getElementById('read-all'), chapters=[...document.querySelectorAll('.guide-chapter')];
+  body.classList.add('reader');
+  document.querySelectorAll('.guide-chapter table').forEach(t=>{const box=document.createElement('div');box.className='table-pan';t.before(box);box.append(t);});
+  function display(scroll){
+    const id=location.hash.slice(1);const el=id&&document.getElementById(id);
+    const ch=el&&el.closest('.guide-chapter'), full=id==='full-guide';
+    body.classList.toggle('on-home',!ch&&!full);body.classList.toggle('full-guide',full);
+    chapters.forEach(c=>c.classList.toggle('active',c===ch));
+    bar.textContent=full?'回到速览':'阅读完整攻略';
+    const day=el&&el.closest('details.day');
+    if(day)document.querySelectorAll('details.day[open]').forEach(other=>{if(other!==day)other.open=false;});
+    if(el){for(let n=el;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true;}
+    if(scroll){if(el)el.scrollIntoView({block:'start',behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});}
+  }
+  bar.onclick=()=>{location.hash=location.hash==='#full-guide'?'top':'full-guide';};
+  window.addEventListener('hashchange',()=>display(true));display(false);
+  window.addEventListener('load',()=>display(!!location.hash));
+  // Maps initialized inside hidden chapters get their true size and original bounds on reveal.
+  if(window.L&&window.ResizeObserver)L.Map.addInitHook(function(){
+    const map=this,box=map.getContainer(),fit=map.fitBounds;let pending;
+    map.fitBounds=function(...args){if(!box.clientWidth||!box.clientHeight){pending=args;return this;}return fit.apply(this,args);};
+    new ResizeObserver(()=>{if(!box.clientWidth||!box.clientHeight)return;map.invalidateSize({pan:false});if(pending){const args=pending;pending=null;fit.apply(map,args);}}).observe(box);
+  });
+  let closed=[];window.addEventListener('beforeprint',()=>{closed=[...document.querySelectorAll('details:not([open])')];closed.forEach(d=>d.open=true);});
+  window.addEventListener('afterprint',()=>closed.forEach(d=>d.open=false));
+})();
+</script>
 <script>
 (function(){
   const places=[["酒店", "悉尼内西区住宿（Haberfield 区域示意）", -33.88, 151.139], ["机场", "悉尼金斯福德·史密斯机场 SYD · 国际 T1", -33.9341, 151.1796], ["市中心与海港", "悉尼歌剧院 Sydney Opera House（前广场／导览）", -33.8572, 151.2153], ["市中心与海港", "海港大桥 Harbour Bridge 东侧人行道", -33.8523, 151.2108], ["市中心与海港", "BridgeMuseum / Pylon Lookout 桥塔", -33.8548, 151.2093], ["市中心与海港", "BridgeClimb 攀桥集合处", -33.8586, 151.2073], ["市中心与海港", "Circular Quay 环形码头／观鲸出发区", -33.8612, 151.2102], ["市中心与海港", "The Rocks 岩石区集市／Jolly 夜市片区", -33.8581, 151.2088], ["市中心与海港", "MCA 当代艺术馆", -33.8598, 151.209], ["市中心与海港", "Cadman's Cottage", -33.8595, 151.2094], ["市中心与海港", "The Rocks Discovery Museum", -33.8593, 151.2083], ["市中心与海港", "Susannah Place Museum", -33.8609, 151.2072], ["市中心与海港", "Sydney Observatory 天文台山", -33.8596, 151.2047], ["市中心与海港", "Barangaroo Reserve", -33.8558, 151.2009], ["市中心与海港", "皇家植物园 Royal Botanic Garden", -33.8642, 151.2166], ["市中心与海港", "麦考利夫人椅 Mrs Macquarie’s Chair", -33.8595, 151.2223], ["市中心与海港", "新州美术馆 Art Gallery of NSW", -33.8688, 151.2173], ["市中心与海港", "新州图书馆 State Library of NSW", -33.8669, 151.2133], ["市中心与海港", "海德公园 Hyde Park", -33.8732, 151.2107], ["市中心与海港", "圣玛丽大教堂 St Mary’s Cathedral", -33.8712, 151.2133], ["市中心与海港", "澳大利亚博物馆 Australian Museum", -33.8744, 151.2131], ["市中心与海港", "Hyde Park Barracks 海德公园兵营", -33.8695, 151.2129], ["市中心与海港", "悉尼博物馆 Museum of Sydney", -33.8637, 151.2117], ["市中心与海港", "悉尼塔 Sydney Tower Eye", -33.8704, 151.2089], ["市中心与海港", "QVB 维多利亚女王大厦", -33.8718, 151.2068], ["市中心与海港", "悉尼市政厅 Town Hall", -33.8735, 151.2069], ["市中心与海港", "圣安德鲁教堂 St Andrew’s Cathedral", -33.8746, 151.2063], ["市中心与海港", "Angel Place 鸟笼巷", -33.8668, 151.2076], ["市中心与海港", "Pitt Street Mall 圣诞灯廊", -33.8697, 151.2091], ["市中心与海港", "Martin Place 圣诞树／市集", -33.8678, 151.2075], ["市中心与海港", "Justice & Police Museum", -33.8621, 151.2124], ["市中心与海港", "Fort Denison 丹尼森堡", -33.8552, 151.2254], ["达令港与内城区", "ICC Sydney 会场", -33.8735, 151.2005], ["达令港与内城区", "Darling Harbour 达令港／Cockle Bay 木栈道", -33.8734, 151.2019], ["达令港与内城区", "海事博物馆 Australian National Maritime Museum", -33.8695, 151.1989], ["达令港与内城区", "SEA LIFE Sydney Aquarium 水族馆", -33.8696, 151.202], ["达令港与内城区", "WILD LIFE Sydney Zoo", -33.869, 151.2021], ["达令港与内城区", "Madame Tussauds 悉尼杜莎夫人蜡像馆", -33.8692, 151.2019], ["达令港与内城区", "Sydney Fish Market 新鱼市场（Blackwattle Bay）", -33.875117, 151.189992], ["达令港与内城区", "谊园 Chinese Garden of Friendship", -33.8755, 151.2028], ["达令港与内城区", "Powerhouse Ultimo（旧馆，见开放说明）", -33.8784, 151.1993], ["达令港与内城区", "Paddy’s Markets Haymarket", -33.8796, 151.2032], ["达令港与内城区", "唐人街 Dixon Street 夜市", -33.8782, 151.2036], ["达令港与内城区", "Darling Square", -33.8772, 151.2013], ["达令港与内城区", "Steam Mill Lane", -33.8782, 151.2013], ["达令港与内城区", "白兔美术馆 White Rabbit Gallery", -33.8875, 151.1996], ["达令港与内城区", "UTS 周泽荣博士大楼 Dr Chau Chak Wing Building", -33.8792, 151.2005], ["达令港与内城区", "One Central Park 垂直花园", -33.8847, 151.2013], ["达令港与内城区", "悉尼大学主楼 The Quadrangle", -33.8861, 151.1898], ["达令港与内城区", "Newtown · King Street", -33.8978, 151.1797], ["达令港与内城区", "Paddington · 周六集市", -33.8857, 151.2302], ["达令港与内城区", "Surry Hills · Crown Street", -33.8839, 151.2135], ["达令港与内城区", "Elizabeth Bay House", -33.8694, 151.2254], ["达令港与内城区", "Centennial Park · Moonlight Cinema", -33.8922, 151.2354], ["东区海岸与南部", "Bondi Beach 邦迪海滩", -33.8908, 151.2743], ["东区海岸与南部", "Bondi 海岸观景点／Bondi to Coogee 步道", -33.8956, 151.2755], ["东区海岸与南部", "Bondi Icebergs 泳池", -33.8946, 151.2747], ["东区海岸与南部", "Tamarama Beach", -33.8995, 151.2705], ["东区海岸与南部", "Bronte Beach", -33.9035, 151.268], ["东区海岸与南部", "Waverley Cemetery", -33.9085, 151.2665], ["东区海岸与南部", "Clovelly Beach", -33.9142, 151.2633], ["东区海岸与南部", "Gordons Bay", -33.9162, 151.2608], ["东区海岸与南部", "Coogee Beach", -33.9206, 151.2585], ["东区海岸与南部", "Wylie’s Baths", -33.9255, 151.2592], ["东区海岸与南部", "Watsons Bay 码头", -33.8433, 151.281], ["东区海岸与南部", "Camp Cove", -33.8402, 151.2798], ["东区海岸与南部", "South Head Heritage Trail／Hornby Lighthouse", -33.8323, 151.2809], ["东区海岸与南部", "The Gap / Gap Park", -33.8432, 151.2832], ["东区海岸与南部", "Diamond Bay Cliff Walk", -33.858, 151.2831], ["东区海岸与南部", "Dudley Page Reserve", -33.8684, 151.2794], ["东区海岸与南部", "Nielsen Park／Shark Beach", -33.8513, 151.2672], ["东区海岸与南部", "Hermitage Foreshore Track 南端", -33.8595, 151.2674], ["东区海岸与南部", "Milk Beach", -33.8524, 151.2654], ["东区海岸与南部", "Rose Bay 轮渡码头", -33.8705, 151.2626], ["东区海岸与南部", "Little Bay Beach", -33.9794, 151.2517], ["东区海岸与南部", "La Perouse 拉彼鲁兹", -33.9873, 151.2325], ["东区海岸与南部", "Brighton-Le-Sands Beach", -33.9612, 151.1562], ["北岸与北部海滩", "Manly Beach／The Corso", -33.7965, 151.2876], ["北岸与北部海滩", "Manly Wharf 曼利码头", -33.8, 151.2845], ["北岸与北部海滩", "Shelly Beach", -33.8004, 151.2975], ["北岸与北部海滩", "North Head／Fairfax Walk", -33.8207, 151.3002], ["北岸与北部海滩", "Spit Bridge · Manly Scenic Walkway 起点", -33.8037, 151.2466], ["北岸与北部海滩", "Taronga Zoo 塔龙加动物园", -33.8433, 151.2413], ["北岸与北部海滩", "Balmoral Beach", -33.8257, 151.2513], ["北岸与北部海滩", "Chowder Bay", -33.8403, 151.2533], ["北岸与北部海滩", "Bradleys Head", -33.853, 151.247], ["北岸与北部海滩", "Cremorne Point 码头／拍照点", -33.8473, 151.231], ["北岸与北部海滩", "Mosman Bay 码头", -33.8389, 151.2333], ["北岸与北部海滩", "Kirribilli · Broughton Street Lookout", -33.8499, 151.2142], ["北岸与北部海滩", "Milson Park · 蓝花楹街区", -33.8432, 151.2152], ["北岸与北部海滩", "Luna Park 月神公园", -33.8475, 151.21], ["北岸与北部海滩", "Wendy Whiteley’s Secret Garden", -33.8446, 151.2076], ["北岸与北部海滩", "Chinamans Beach", -33.8192, 151.2495], ["北岸与北部海滩", "Freshwater Beach", -33.7821, 151.2911], ["北岸与北部海滩", "Narrabeen Lagoon", -33.7147, 151.2867], ["北岸与北部海滩", "Mona Vale Beach", -33.6778, 151.3119], ["北岸与北部海滩", "Avalon Beach", -33.6362, 151.3306], ["岛屿、西区、蓝山与南海岸", "Cockatoo Island 鹦鹉岛", -33.8475, 151.1713], ["岛屿、西区、蓝山与南海岸", "Powerhouse Parramatta 新馆", -33.812814, 151.006128], ["岛屿、西区、蓝山与南海岸", "Featherdale Wildlife Park", -33.7664, 150.884], ["岛屿、西区、蓝山与南海岸", "Katoomba 卡通巴车站", -33.7128, 150.3113], ["岛屿、西区、蓝山与南海岸", "Echo Point／蓝山三姐妹峰／Three Sisters Walk", -33.732, 150.312], ["岛屿、西区、蓝山与南海岸", "Giant Stairway 巨人阶梯", -33.7331, 150.3135], ["岛屿、西区、蓝山与南海岸", "Scenic World", -33.7288, 150.3003], ["岛屿、西区、蓝山与南海岸", "Leura 小镇", -33.7128, 150.3314], ["岛屿、西区、蓝山与南海岸", "Lincoln’s Rock", -33.751, 150.3703], ["岛屿、西区、蓝山与南海岸", "Grand Canyon Track · Evans Lookout", -33.6471, 150.3264], ["岛屿、西区、蓝山与南海岸", "Royal National Park · Bundeena 步道入口", -34.086, 151.15], ["岛屿、西区、蓝山与南海岸", "Wedding Cake Rock 婚礼蛋糕岩", -34.1074, 151.1382], ["岛屿、西区、蓝山与南海岸", "Figure Eight Pools 八字池", -34.1932, 151.0383], ["岛屿、西区、蓝山与南海岸", "Bald Hill Lookout", -34.2235, 150.9964], ["岛屿、西区、蓝山与南海岸", "Kiama Blowhole 喷水洞", -34.6712, 150.862], ["岛屿、西区、蓝山与南海岸", "Gerringong 小镇", -34.7471, 150.8289], ["岛屿、西区、蓝山与南海岸", "Minnamurra 河口", -34.624, 150.8562]], sel=document.getElementById('atlas-place'), link=document.getElementById('atlas-external');
@@ -3581,17 +3616,7 @@ mk('map-conf',[
   m.fitBounds(pts.map(function(p){return [p[0],p[1]];}),{padding:[30,30]});
 })();
 
-(function(){
-  function openHash(){
-    var h=location.hash.slice(1); if(!h) return;
-    var el=document.getElementById(h);
-    if(!el) return;
-    for(var p=el;p;p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
-    el.scrollIntoView({block:'start'});
-  }
-  window.addEventListener('hashchange',openHash);
-  window.addEventListener('load',openHash);
-})();
+
 </script>
 
 </body></html>
