@@ -63,7 +63,7 @@
   .hotel strong{color:var(--brand)}
 .review-photo{margin:8px 0 0;max-width:210px}.review-photo img{display:block;width:100%;height:auto;border-radius:4px}.review-photo figcaption{font-size:11px;line-height:1.4;margin-top:3px;color:#57606a}
 
-.date-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:8px}.date-grid a{padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}.date-grid b,.date-grid span{display:block}.date-grid b{color:var(--brand)}.date-grid span{font-size:14px}.quick-links{display:flex;flex-wrap:wrap;gap:8px 18px}.quick-note{border-left:3px solid var(--warn);padding-left:12px}.intro-notes summary,.day-context summary,details.day>summary{cursor:pointer;font-weight:600}.reading-bar{display:none}.reader .reading-bar{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1100;padding:6px 10px;background:var(--bg);border-bottom:1px solid var(--line)}.reading-bar button{cursor:pointer;padding:5px 10px}.reader.on-home .reading-bar>a{visibility:hidden}.reader:not(.on-home) :is(#quick-home,.toc,.intro-notes){display:none}.reader:not(.full-guide) .guide-chapter:not(.active){display:none}.reader [id]{scroll-margin-top:54px}.reader .guide-chapter>h2{margin-top:16px}.reader .day{padding:10px 14px}.guide-chapter select{max-width:100%}.table-pan{max-width:100%;overflow-x:auto}.table-pan:focus-visible{outline:2px solid var(--brand2)}
+.date-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:8px}.date-grid a{padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}.date-grid b,.date-grid span{display:block}.date-grid b{color:var(--brand)}.date-grid span{font-size:14px}.quick-links{display:flex;flex-wrap:wrap;gap:8px 18px}.quick-note{border-left:3px solid var(--warn);padding-left:12px}.intro-notes summary,.day-context summary,details.day>summary{cursor:pointer;font-weight:600}.reading-bar{display:none}.reader .reading-bar{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1100;padding:6px 10px;background:var(--bg);border-bottom:1px solid var(--line)}.reading-bar button{cursor:pointer;padding:5px 10px}.reader:not(.full-guide):not(.on-home) :is(#quick-home,.toc,.intro-notes){display:none}.reader:not(.full-guide) .guide-chapter:not(.active){display:none}.reader [id]{scroll-margin-top:54px}.reader .guide-chapter>h2{margin-top:16px}.reader .day{padding:10px 14px}.guide-chapter select{max-width:100%}.table-pan{max-width:100%;overflow-x:auto}.table-pan:focus-visible{outline:2px solid var(--brand2)}
 @media(max-width:720px){.wrap{padding:15px 12px 45px}.guide-chapter .table-pan table{min-width:540px}.guide-chapter .table-pan th,.guide-chapter .table-pan td{font-size:14px;padding:7px}.review-photo{min-width:125px}}
 @media print{.reader .guide-chapter:not(.active){display:block!important}.reading-bar{display:none!important}.table-pan{overflow:visible}.wrap{max-width:none}}
 .night-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}.night-cards figure{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:12px;margin:0;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card)}.night-cards img{display:block;width:100%;height:auto;max-height:180px;object-fit:contain}.night-cards figcaption{font-size:14px;line-height:1.55}.night-cards p{margin:4px 0}.night-cards small{color:var(--muted)}@media(max-width:760px){.night-cards{grid-template-columns:1fr}}
@@ -768,8 +768,9 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
   <h1>🐨 悉尼 · NeurIPS 2026 参会 + 游玩 · 12/7–12/12</h1>
   <div class="subtitle">12/7（周一）到悉尼 → 会场 ICC Sydney（Darling Harbour）→ 12/12（周六）返程 · 4 场 poster + 1 次线上会议 · 白天玩、晚上也排满</div>
 </header>
+<div class="reading-bar"><a href="#quick-home">行程与目录</a><button type="button" id="read-all">切换到精简浏览</button></div>
 <section id="quick-home" aria-label="行程速览">
-<h2>六天怎么玩</h2><p>先选日期看当天路线，再按需查地图或订单。</p>
+<h2>六天怎么玩</h2><p>下方是完整正文；可以顺着读，也可以点日期或目录直接跳到需要的位置。</p>
 <div class="date-grid"><a href="#day-1"><b>12/7 周一</b><span>抵达悉尼｜植物园、歌剧院、码头日落</span></a><a href="#day-2"><b>12/8 周二</b><span>邦迪至库吉海岸步道｜17:00 海报</span></a><a href="#day-3"><b>12/9 周三</b><span>曼利渡轮与海边步道｜17:00 海报、晚间美术馆</span></a><a href="#day-4"><b>12/10 周四</b><span>ICC 会场与达令港｜10:00 必到、17:00 海报</span></a><a href="#day-5"><b>12/11 周五</b><span>上午退房、10:30 线上会｜动物园与夜市</span></a><a href="#day-6"><b>12/12 周六</b><span>周六集市｜18:25 前到 T1，21:25 起飞</span></a></div>
 <p class="quick-links"><a href="#guide-sights">景点地图</a><a href="#s0">航班与酒店</a><a href="#s0b">机酒预算</a><a href="#s15q">每天吃什么</a><a href="#s17">紧急求助</a></p>
 <p class="quick-note"><strong>还需确认：</strong>12/11 晚住宿。已订四晚到周五上午，周六晚上才飞。</p>
@@ -787,7 +788,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li><a href="#guide-safety">09 · 安全、风险与紧急求助</a></li>
 <li><a href="#refs">10 · 资料来源</a></li>
 </ol></nav>
-<details class="intro-notes"><summary>出发前待办、实用提醒与资料说明</summary>
+<details open class="intro-notes"><summary>出发前待办、实用提醒与资料说明</summary>
 
 <div class="callout info" style="font-size:13.5px">
 <strong>📏 怎么读这份攻略：</strong>
@@ -826,9 +827,9 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </details>
 
 
-<div class="reading-bar"><a href="#top">← 行程速览 / 目录</a><button type="button" id="read-all">阅读完整攻略</button></div>
+
 <section class="guide-chapter"><h2 id="guide-days">01 · 每日行程与会议</h2><p class="chapter-lead">先选当天路线；会议时间不能动时，再查哪些景点可以换。</p><nav class="topic-menu" aria-label="本章主题"><a href="#topic-guide-days-1">按日期看路线</a><a href="#topic-guide-days-2">什么时候必须回 ICC？</a><a href="#topic-guide-days-3">时间撞了怎么选？</a></nav><details class="topic" id="topic-guide-days-1" open><summary><strong>按日期看路线</strong><small>12/7 至 12/12，每天的地图与时间表</small></summary>
-<h3 id="s7">01.1 · 12/7–12/12 每日安排</h3><details class="day-context"><summary>会场地图与排法说明</summary>
+<h3 id="s7">01.1 · 12/7–12/12 每日安排</h3><details open class="day-context"><summary>会场地图与排法说明</summary>
 
 <div class="callout" style="font-size:12.5px;background:#f6f8fa;border-left-color:#8250df"><strong>📌 本章怎么来的：</strong>这是<strong>把已核实的营业时间、票价、交通时刻拼成的时间表</strong>，本身不引入新数据——<strong>每个点的依据都在 03（门票）、05（交通）、08（景点总表）、24（晚间活动）里带 [N] 编号</strong>。标<span class="est">估算</span>的是按距离和班次推的时间，<strong>不是官方时刻表</strong>。</div>
 
@@ -851,7 +852,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 
 
 </details>
-<details class="day" id="day-1"><summary>12/7 周一 · 抵达悉尼｜植物园、歌剧院、码头日落</summary>
+<details open class="day" id="day-1"><summary>12/7 周一 · 抵达悉尼｜植物园、歌剧院、码头日落</summary>
 <p>机场 → 酒店放行李 → Darling Square 午餐、ICC 领证 → 皇家植物园 → 麦考利夫人椅 → 歌剧院 → 环形码头。晚上回酒店正式入住，下午不折返。</p>
 <div id="map-d1" class="lmap" style="height:330px"></div>
 <ul>
@@ -866,7 +867,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </ul>
 </details>
 
-<details class="day" id="day-2"><summary>12/8 周二 · 邦迪至库吉海岸步道｜17:00 海报</summary>
+<details open class="day" id="day-2"><summary>12/8 周二 · 邦迪至库吉海岸步道｜17:00 海报</summary>
 
 <div style="margin:6px 0 4px;font-size:13px;color:#57606a">🗺️ Day 2 路线：Bondi → Coogee 海岸步道 + 傍晚会场（坐标为示意）</div>
 <div id="map-d2" class="lmap" style="height:330px"></div>
@@ -889,7 +890,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </ul>
 </details>
 
-<details class="day" id="day-3"><summary>12/9 周三 · 曼利渡轮与海边步道｜17:00 海报、晚间美术馆</summary>
+<details open class="day" id="day-3"><summary>12/9 周三 · 曼利渡轮与海边步道｜17:00 海报、晚间美术馆</summary>
 
 <div style="margin:6px 0 4px;font-size:13px;color:#57606a">🗺️ Day 3 路线：Manly 渡轮 + 海边 + 会场 + 美术馆夜场（坐标为示意）</div>
 <div id="map-d3" class="lmap" style="height:330px"></div>
@@ -910,7 +911,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <div class="budget-box">💡 周三交通费封顶 AUD 19.30，Manly 来回渡轮加轻轨不会超 <span class="src"><a href="#r13">[13]</a></span>。</div>
 </details>
 
-<details class="day" id="day-4"><summary>12/10 周四 · ICC 会场与达令港｜10:00 必到、17:00 海报</summary>
+<details open class="day" id="day-4"><summary>12/10 周四 · ICC 会场与达令港｜10:00 必到、17:00 海报</summary>
 
 <div style="margin:6px 0 4px;font-size:13px;color:#57606a">🗺️ Day 4 路线：只在场馆附近（上午 10:00 必到）（坐标为示意）</div>
 <div id="map-d4" class="lmap" style="height:330px"></div>
@@ -926,7 +927,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </ul>
 </details>
 
-<details class="day" id="day-5"><summary>12/11 周五 · 上午退房、10:30 线上会｜动物园与夜市</summary>
+<details open class="day" id="day-5"><summary>12/11 周五 · 上午退房、10:30 线上会｜动物园与夜市</summary>
 
 <div style="margin:6px 0 4px;font-size:13px;color:#57606a">🗺️ Day 5 路线：酒店退房 → 会议 → 动物园 → 夜市 → 今晚住哪？（坐标为示意）</div>
 <div id="map-d5" class="lmap" style="height:330px"></div>
@@ -961,7 +962,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </ul>
 </details>
 
-<details class="day" id="day-6"><summary>12/12 周六 · 周六集市｜18:25 前到 T1，21:25 起飞</summary>
+<details open class="day" id="day-6"><summary>12/12 周六 · 周六集市｜18:25 前到 T1，21:25 起飞</summary>
 
 <div style="margin:6px 0 4px;font-size:13px;color:#57606a">🗺️ Day 6 路线：寄存行李 → 植物园 → The Rocks 集市 → 取行李 → 机场 T1（坐标为示意）</div>
 <div id="map-d6" class="lmap" style="height:330px"></div>
@@ -999,7 +1000,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <!-- ========== 晚间活动 ========== -->
 
 </details>
-<details class="topic" id="topic-guide-days-2"><summary><strong>什么时候必须回 ICC？</strong><small>海报场次、会场与交通</small></summary>
+<details open class="topic" id="topic-guide-days-2"><summary><strong>什么时候必须回 ICC？</strong><small>海报场次、会场与交通</small></summary>
 <h3 id="s4c">01.2 · NeurIPS 会场与日程</h3>
 
 <div class="callout ok">
@@ -1031,7 +1032,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <p>会场在 Darling Harbour。12/11 上午先退房，10:30 线上会议的地点另行确认。<a href="#s0">查看已订住宿和返程时间</a>。</p>
 
 </details>
-<details class="topic" id="topic-guide-days-3"><summary><strong>时间撞了怎么选？</strong><small>比较备选路线和放弃项</small></summary>
+<details open class="topic" id="topic-guide-days-3"><summary><strong>时间撞了怎么选？</strong><small>比较备选路线和放弃项</small></summary>
 <h3 id="s7d">01.3 · 时间冲突与取舍</h3>
 <div class="callout danger" style="font-size:13px"><strong>说明：</strong>这是我把每天时间表逐条对了一遍后找出的<strong>塞不下或有冲突</strong>的地方。每条给出选项和代价；<strong>没有"我选哪个"</strong>。带 <span class="unv">未核实</span> 的是我没查到的数字。</div>
 <table style="font-size:13px">
@@ -1068,7 +1069,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <p style="font-size:12.5px;color:var(--muted)">📌 同时核对到的官网信息（2026/12/1 打开）：澳大利亚博物馆<strong>每天 10:00–17:00、免费、仅 12/25 闭馆</strong> <span class="src"><a href="#r322">[322]</a></span>；<br>Powerhouse Parramatta <strong>每天 10:00–17:00，周五到 21:00，免费</strong>，12/25 闭馆 <span class="src"><a href="#r323">[323]</a></span>。<br><strong>MCA 官网（2026/12/1）：周二闭馆，周四 10:00–21:00，其余 10:00–17:00</strong>，与攻略一致（门票价仍 <span class="unv">未核实</span>）；<br>Martin Place 市集已在上面的官方活动页核实（12/2 起 11:00–21:15）；<br>The Rocks 集市 12 月具体时段仍 <span class="unv">未核实</span>。</p>
 </details>
 
-<details class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s7">12/7–12/12 每日安排</a> · <a href="#s4c">NeurIPS 会场与日程</a> · <a href="#s7d">时间冲突与取舍</a></p></details>
+<details open class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s7">12/7–12/12 每日安排</a> · <a href="#s4c">NeurIPS 会场与日程</a> · <a href="#s7d">时间冲突与取舍</a></p></details>
 
 <p><a href="#top">← 返回行程速览</a></p></section>
 <section class="guide-chapter"><h2 id="guide-logistics">02 · 航班、住宿与交通预算</h2><p class="chapter-lead">先查已订行程和剩余预算；出门前再看机场、酒店和交通。</p><nav class="topic-menu" aria-label="本章主题"><a href="#topic-guide-logistics-1">查航班与住宿</a><a href="#topic-guide-logistics-2">还剩多少住宿预算？</a><a href="#topic-guide-logistics-3">在地图上定位</a><a href="#topic-guide-logistics-4">怎么乘车？</a><a href="#topic-guide-logistics-5">怎么付款与退税？</a></nav><details class="topic" id="topic-guide-logistics-1" open><summary><strong>查航班与住宿</strong><small>抵达、入住、退房与返程</small></summary>
@@ -1086,8 +1087,13 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <ul><li><strong>12/11：</strong>退房后 10:30 开线上会；会议地点和当晚住宿尚未确认。</li>
 <li><strong>12/12：</strong>白天取好行李，建议 18:25 前到悉尼 T1，为 21:25 起飞预留 3 小时。这是出行建议，不是航司的值机截止时间。</li></ul>
 
+<h4>实际出行：行李、会场和退房后的会议</h4>
+
+<ul><li><strong>12/7 落地：</strong>上午到、14:00 起才可入住。先向前台确认能否寄存大件行李；去 ICC 可搭 L1 到 Exhibition Centre 再步行。领证后按<a href="#day-1">首日海港路线</a>游览，晚上回酒店正式入住。</li>
+<li><strong>12/11 退房：</strong>最晚 10:00 退房，10:30 开线上会。先问能否延退；如不能，确认大堂能否开会、有无 Wi-Fi 和电源，以及行李最晚几点取。前台可直接问：<span lang="en">Could I leave my bags here after check-out and use the lobby for a 10:30 meeting?</span></li>
+<li><strong>12/12 去机场：</strong>先确认当天的行李领取地点，不能默认前一晚退房后酒店还能保管。取完行李再去 T1，建议 18:25 前到；如办退税，把小票和商品放在方便出示的位置。</li></ul>
 </details>
-<details class="topic" id="topic-guide-logistics-2"><summary><strong>还剩多少住宿预算？</strong><small>已付机票、四晚房费及 12/11 晚余额</small></summary>
+<details open class="topic" id="topic-guide-logistics-2"><summary><strong>还剩多少住宿预算？</strong><small>已付机票、四晚房费及 12/11 晚余额</small></summary>
 <h3 id="s0b">02.3 · 机票与住宿预算</h3>
 <ul id="budgetnote">
 <li><strong>预算：</strong>¥15,000，仅含机票与住宿。</li>
@@ -1099,7 +1105,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </ul>
 
 </details>
-<details class="topic" id="topic-guide-logistics-3"><summary><strong>在地图上定位</strong><small>酒店、机场及景点的相对位置</small></summary>
+<details open class="topic" id="topic-guide-logistics-3"><summary><strong>在地图上定位</strong><small>酒店、机场及景点的相对位置</small></summary>
 <section id="trip-atlas" aria-label="景点、酒店与机场地图">
 <h3>景点、酒店与机场总图</h3>
 <p>🔵 景点与步道　🟣 酒店　🟠 机场。默认看悉尼市区；可缩放、点击标记，或按地区选点。步道标入口或代表点，街区标中心，不代表导航路线。公开版住宿仅标区域。</p>
@@ -1110,7 +1116,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </section>
 
 </details>
-<details class="topic" id="topic-guide-logistics-4"><summary><strong>怎么乘车？</strong><small>每日交通、票价与当地开销</small></summary>
+<details open class="topic" id="topic-guide-logistics-4"><summary><strong>怎么乘车？</strong><small>每日交通、票价与当地开销</small></summary>
 <h3 id="s2a">02.2 · 悉尼交通与车费</h3>
 
 <div class="callout ok">
@@ -1159,7 +1165,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <!-- ========== 徒步 ========== -->
 
 </details>
-<details class="topic" id="topic-guide-logistics-5"><summary><strong>怎么付款与退税？</strong><small>银行卡分工、退税条件</small></summary>
+<details open class="topic" id="topic-guide-logistics-5"><summary><strong>怎么付款与退税？</strong><small>银行卡分工、退税条件</small></summary>
 <h3 id="s2">02.4 · 付款与退税</h3>
 
 <div class="callout ok">
@@ -1193,7 +1199,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <!-- ========== 签证 + 行前 ========== -->
 </details>
 
-<details class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#trip-atlas">地点总图</a> · <a href="#s0">已订航班与住宿</a> · <a href="#s2a">悉尼交通与车费</a> · <a href="#s0b">机票与住宿预算</a> · <a href="#s2">付款与退税</a></p></details>
+<details open class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#trip-atlas">地点总图</a> · <a href="#s0">已订航班与住宿</a> · <a href="#s2a">悉尼交通与车费</a> · <a href="#s0b">机票与住宿预算</a> · <a href="#s2">付款与退税</a></p></details>
 
 <p><a href="#top">← 返回行程速览</a></p></section>
 <section class="guide-chapter"><h2 id="guide-arrival">03 · 行前准备与澳洲入境</h2><p class="chapter-lead">按时间准备：出发前备文件，落地后过关，需要时再查现场规则。</p><nav class="topic-menu" aria-label="本章主题"><a href="#topic-guide-arrival-1">出发前备齐什么？</a><a href="#topic-guide-arrival-2">落地后怎么走？</a><a href="#topic-guide-arrival-3">逐项核对行前与在途事项</a><a href="#topic-guide-arrival-4">抵达后的现场规则</a></nav><details class="topic" id="topic-guide-arrival-1" open><summary><strong>出发前备齐什么？</strong><small>签证、文件与行李</small></summary>
@@ -1257,7 +1263,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <!-- ========== 会议日程 ========== -->
 
 </details>
-<details class="topic" id="topic-guide-arrival-2"><summary><strong>落地后怎么走？</strong><small>入境、申报与生物安检</small></summary>
+<details open class="topic" id="topic-guide-arrival-2"><summary><strong>落地后怎么走？</strong><small>入境、申报与生物安检</small></summary>
 <h3 id="s5">03.2 · 悉尼入境与生物安检</h3>
 
 <div class="callout danger">
@@ -1292,7 +1298,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </div>
 
 </details>
-<details class="topic" id="topic-guide-arrival-3"><summary><strong>逐项核对行前与在途事项</strong><small>从出发前到落地当天</small></summary>
+<details open class="topic" id="topic-guide-arrival-3"><summary><strong>逐项核对行前与在途事项</strong><small>从出发前到落地当天</small></summary>
 <details open class="fold" id="s5b"><summary>03.3 · 行前与在途检查清单<span class="hint">点击展开</span></summary>
 
 
@@ -1322,7 +1328,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </table>
 
 </details>
-<details class="topic" id="topic-guide-arrival-4"><summary><strong>抵达后的现场规则</strong><small>澳洲习惯、突发状况、退房与景点开放日</small></summary>
+<details open class="topic" id="topic-guide-arrival-4"><summary><strong>抵达后的现场规则</strong><small>澳洲习惯、突发状况、退房与景点开放日</small></summary>
 <h3>03.6 · 全程通用的"澳洲规矩"</h3>
 <ul style="font-size:13px">
 <li><strong>过马路：</strong>先看右。车让人是常态，但<strong>走到斑马线要和司机对上眼</strong>；闯红灯罚款很重。</li>
@@ -1397,7 +1403,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <div class="callout danger" style="font-size:13px"><strong>⚠️ 最容易被忽略的一条：</strong>你 12/8 周二、12/9 周三晚上都要去会场，<strong>但 MCA 周二闭馆、天文台周一到周三关门</strong>——这两个"晚上顺路"的想法都不成立。能晚上去的只有：<strong>新州美术馆（周三到 22:00）、Martin Place 灯光、QVB（周四到 21:00）</strong>。</div>
 </details>
 
-<details class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s3">签证与行前准备</a> · <a href="#s5">悉尼入境与生物安检</a> · <a href="#s5b">行前与在途检查清单</a></p></details>
+<details open class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s3">签证与行前准备</a> · <a href="#s5">悉尼入境与生物安检</a> · <a href="#s5b">行前与在途检查清单</a></p></details>
 
 <p><a href="#top">← 返回行程速览</a></p></section>
 <section class="guide-chapter"><h2 id="guide-sights">04 · 悉尼景点：地图、门票与口碑</h2><p class="chapter-lead">先点地图选地点。已有目的地时，直接对照门票、现场照片和好差评。</p><nav class="topic-menu" aria-label="本章主题"><a href="#topic-guide-sights-1">从地图选景点</a><a href="#topic-guide-sights-2">看实拍、好评与差评</a><a href="#topic-guide-sights-3">按区域拼半日路线</a><a href="#topic-guide-sights-4">查门票和开放时间</a><a href="#topic-guide-sights-5">按景点读游客笔记</a><a href="#topic-guide-sights-6">餐饮、机位和专题笔记</a><a href="#topic-guide-sights-7">核对证据与局限</a></nav><details class="topic" id="topic-guide-sights-1" open><summary><strong>从地图选景点</strong><small>按区域筛选，点标记查票价和风评</small></summary>
@@ -1411,7 +1417,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <p class="chapter-nav"><a href="#s2t">按区域找景点</a> · <a href="#s1">门票与游览时间</a> · <a href="#s2f">经典景点怎么选</a> · <a href="#s2s15">热门景点的好评与差评</a> · <a href="#s2s">按景点查小红书笔记</a> · <a href="#s2x">旅行者实地体验</a></p>
 
 </details>
-<details class="topic" id="topic-guide-sights-2"><summary><strong>看实拍、好评与差评</strong><small>19 项体验并列比较</small></summary>
+<details open class="topic" id="topic-guide-sights-2"><summary><strong>看实拍、好评与差评</strong><small>19 项体验并列比较</small></summary>
 <h3 id="s2s15">04.13 · 热门景点的好评与差评</h3>
 
 <div class="callout info" style="font-size:13px">
@@ -1486,7 +1492,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </div>
 
 </details>
-<details class="topic" id="topic-guide-sights-3"><summary><strong>按区域拼半日路线</strong><small>港湾、东区、北岸及周边一日游</small></summary>
+<details open class="topic" id="topic-guide-sights-3"><summary><strong>按区域拼半日路线</strong><small>港湾、东区、北岸及周边一日游</small></summary>
 <details open class="fold" id="s2t"><summary>04.1 · 按区域找景点<span class="hint">点击展开</span></summary>
 
 
@@ -1576,7 +1582,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 
 <p style="font-size:12.5px;color:var(--muted)">📌 <strong>表中"时间未核实"的，都是官网拒绝访问或页面只有 JS 渲染</strong>（我 2026/12/2 逐个试过）：Cadman's Cottage、Rocks Discovery Museum、Susannah Place、新州图书馆、Hyde Park Barracks、谊园、Luna Park、Featherdale。要去之前先搜官网或打电话。</p>
 
-<details class="fold" id="s2s13"><summary>04.7 · 🏛️ 博物馆 / 教堂 / 海岸线（又读 35 篇，含 3 条与旧说法冲突）<span class="hint">点击展开</span></summary>
+<details open class="fold" id="s2s13"><summary>04.7 · 🏛️ 博物馆 / 教堂 / 海岸线（又读 35 篇，含 3 条与旧说法冲突）<span class="hint">点击展开</span></summary>
 
 
 <div class="callout danger" style="font-size:13px">
@@ -1649,7 +1655,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </div>
 
 </details>
-<details class="topic" id="topic-guide-sights-4"><summary><strong>查门票和开放时间</strong><small>价格、游览时长与经典景点评估</small></summary>
+<details open class="topic" id="topic-guide-sights-4"><summary><strong>查门票和开放时间</strong><small>价格、游览时长与经典景点评估</small></summary>
 <details open class="fold" id="s1"><summary>04.9 · 门票与游览时间<span class="hint">点击展开</span></summary>
 
 
@@ -1733,7 +1739,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <!-- ========== 交通 ========== -->
 
 </details>
-<details class="topic" id="topic-guide-sights-5"><summary><strong>按景点读游客笔记</strong><small>从歌剧院到蓝山的体验记录</small></summary>
+<details open class="topic" id="topic-guide-sights-5"><summary><strong>按景点读游客笔记</strong><small>从歌剧院到蓝山的体验记录</small></summary>
 <details open class="fold" id="s2s"><summary>04.14 · 按景点查小红书笔记<span class="hint">点击展开</span></summary>
 
 
@@ -1845,7 +1851,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </ul>
 
 </details>
-<details class="topic" id="topic-guide-sights-6"><summary><strong>餐饮、机位和专题笔记</strong><small>补充店铺、免费场馆与拍照地点</small></summary>
+<details open class="topic" id="topic-guide-sights-6"><summary><strong>餐饮、机位和专题笔记</strong><small>补充店铺、免费场馆与拍照地点</small></summary>
 <details open class="fold" id="s15w"><summary>04.25 · 小红书·再读 36 篇（2026/12/1，补前面没读到的店和更多菜系）<span class="hint">点击展开</span></summary>
 
 <div class="callout info" style="font-size:13px">
@@ -1892,7 +1898,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </table>
 <p style="font-size:12.5px;color:var(--muted)">📌 <strong>没找到：</strong>Totti's 仍无新笔记；Toby's Estate 只有一次名单提及，<strong>没有评价和价格</strong>；这批也没有 12 月的笔记。</p>
 
-<details class="fold" id="s2s11"><summary>04.28 · 📸 必去打卡点 · 机位版（又读 32 篇，2026/12/1）<span class="hint">点击展开</span></summary>
+<details open class="fold" id="s2s11"><summary>04.28 · 📸 必去打卡点 · 机位版（又读 32 篇，2026/12/1）<span class="hint">点击展开</span></summary>
 
 
 <div class="callout info" style="font-size:13px">
@@ -1926,7 +1932,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <p style="margin:4px 0 0;font-size:12.5px;color:var(--muted)">前四条都不花钱；歌剧院内部导览 AUD 50（我已核实）另有价值，但不算"机位"。</p>
 </div>
 
-<details class="fold" id="s2s12"><summary>04.29 · 🏛️ 免费博物馆 / 12 月圣诞活动 / 观景点（又读 32 篇）<span class="hint">点击展开</span></summary>
+<details open class="fold" id="s2s12"><summary>04.29 · 🏛️ 免费博物馆 / 12 月圣诞活动 / 观景点（又读 32 篇）<span class="hint">点击展开</span></summary>
 
 <div class="callout info" style="font-size:13px"><strong>这一批搜的是</strong>博物馆、观景台、小众街区、岩石区、达令港、圣诞活动、建筑、塔龙加。<strong>开放时间和票价大多是笔记作者写的，我只标"笔记写的"，没有官网核实；和我官网核实过的数字冲突时，下面单独列出来</strong>。</div>
 
@@ -1973,7 +1979,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </details>
 
 </details>
-<details class="topic" id="topic-guide-sights-7"><summary><strong>核对证据与局限</strong><small>原帖、官方核对及未覆盖的问题</small></summary>
+<details open class="topic" id="topic-guide-sights-7"><summary><strong>核对证据与局限</strong><small>原帖、官方核对及未覆盖的问题</small></summary>
 <details open class="fold" id="s2x"><summary>04.30 · 旅行者实地体验<span class="hint">点击展开</span></summary>
 
 
@@ -2114,7 +2120,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <p style="font-size:12.5px;color:var(--muted)">📌 <strong>未核实：</strong>F9 渡轮到 Watsons Bay 的准确时长（笔记写 25 分钟，我前面写 23 分钟，以 Transport NSW 为准）；"最后一班 19:00"（单篇笔记）<span class="src"><a href="#r373">[373]</a></span> <a href="https://www.xiaohongshu.com/explore/6ac8d0ce0000000015011572" rel="noopener nofollow" style="font-size:11px">原帖↗</a>；Dudley Page 的公交班次。海滩本身都免费。</p>
 
 </details>
-<details class="topic" id="topic-guide-outdoors-2"><summary><strong>选步道、查关闭情况</strong><small>路线地图、时长与注意事项</small></summary>
+<details open class="topic" id="topic-guide-outdoors-2"><summary><strong>选步道、查关闭情况</strong><small>路线地图、时长与注意事项</small></summary>
 <details open class="fold" id="s2h"><summary>05.6 · 徒步路线与关闭信息<span class="hint">点击展开</span></summary>
 
 
@@ -2155,7 +2161,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </details>
 
 </details>
-<details class="topic" id="topic-guide-outdoors-3"><summary><strong>要不要留一天给蓝山？</strong><small>比较四种排法与时间代价</small></summary>
+<details open class="topic" id="topic-guide-outdoors-3"><summary><strong>要不要留一天给蓝山？</strong><small>比较四种排法与时间代价</small></summary>
 <details open class="fold" id="s7bm"><summary>05.7 · 蓝山的四种排法<span class="hint">点击展开</span></summary>
 
 
@@ -2182,7 +2188,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </details>
 </details>
 
-<details class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s2s14">海滩与日落点</a> · <a href="#s2h">徒步路线与关闭信息</a> · <a href="#s7bm">蓝山的四种排法</a></p></details>
+<details open class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s2s14">海滩与日落点</a> · <a href="#s2h">徒步路线与关闭信息</a> · <a href="#s7bm">蓝山的四种排法</a></p></details>
 
 <p><a href="#top">← 返回行程速览</a></p></section>
 <section class="guide-chapter"><h2 id="guide-night">06 · 悉尼夜游与圣诞活动</h2><p class="chapter-lead">先看每晚能赶上的活动，再决定是看灯、逛市集，还是从会场散步回去。</p><nav class="topic-menu" aria-label="本章主题"><a href="#topic-guide-night-1">按日期选今晚的活动</a><a href="#topic-guide-night-2">看图选圣诞灯饰</a><a href="#topic-guide-night-3">按项目查时间与地点</a><a href="#topic-guide-night-4">20:00 散场后还能去哪？</a></nav><details class="topic" id="topic-guide-night-1" open><summary><strong>按日期选今晚的活动</strong><small>12/7–12/12 的可选项目与时间冲突</small></summary>
@@ -2198,9 +2204,9 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </table>
 
 </details>
-<details class="topic" id="topic-guide-night-2"><summary><strong>看图选圣诞灯饰</strong><small>Martin Place 与 QVB；市集不是每天开</small></summary>
+<details open class="topic" id="topic-guide-night-2"><summary><strong>看图选圣诞灯饰</strong><small>Martin Place 与 QVB；市集不是每天开</small></summary>
 <div class="night-cards"><figure><img src="img/martin-place-christmas-2021.jpg" loading="lazy" decoding="async" alt="Martin Place 的圣诞树，树顶星星和红绿装饰在夜间亮起（2021）"><figcaption><strong>Martin Place｜想听合唱，留给周五</strong><p>12/11 可先逛 Pitt St 灯廊，再到广场听合唱、等 20:00 灯光秀。图为 2021 年实拍，并非今年的布置。</p><small><a href="https://commons.wikimedia.org/wiki/File:Martin_Place_Christmas_Tree.jpg">Dushan Hanuska · 原图</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption></figure><figure><img src="img/wiki-qvb.jpg" loading="lazy" decoding="async" alt="QVB 维多利亚女王大厦"><figcaption><strong>QVB｜天黑前先逛室内</strong><p>从楼上回廊看中庭，再步行去 Pitt St 看灯。照片展示建筑与取景角度，不是今年的圣诞树。</p><small><a href="https://commons.wikimedia.org/wiki/File:Queen_Victoria_Building,_Sydney,_interior_view_20230206_1.jpg">DXR · 原图</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure></div>
-<details class="fold" id="s4x"><summary>06.1 · 圣诞灯光、市集与演出<span class="hint">点击展开</span></summary>
+<details open class="fold" id="s4x"><summary>06.1 · 圣诞灯光、市集与演出<span class="hint">点击展开</span></summary>
 
 
 <div class="callout danger" style="font-size:13px">
@@ -2213,7 +2219,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 
 </details>
 </details>
-<details class="topic" id="topic-guide-night-3"><summary><strong>按项目查时间与地点</strong><small>灯廊、合唱、投影、市集和演出</small></summary>
+<details open class="topic" id="topic-guide-night-3"><summary><strong>按项目查时间与地点</strong><small>灯廊、合唱、投影、市集和演出</small></summary>
 <h3>06.3 · 项目清单（含官方时间和笔记里的体验）</h3>
 <table style="font-size:12.5px">
 <tr><th>项目</th><th>时间 / 地点</th><th>怎么玩 / 提醒</th></tr>
@@ -2245,7 +2251,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <p style="font-size:12.5px;color:var(--muted)">📌 12/6（周日，你在飞机上）有 Bondi 复古市集 10:00–16:00、Glebe Matsuri 日本祭 11:00–18:00、Pyrmont 圣诞音乐会 17:30–20:30（笔记写，未核实官方）<span class="src"><a href="#r433">[433]</a></span> <a href="https://www.xiaohongshu.com/explore/6b042d37000000002a03a6d2" rel="noopener nofollow" style="font-size:11px">原帖↗</a>，<strong>你都赶不上</strong>。<br>📌 25 个圣诞集市的清单见一篇笔记 <span class="src"><a href="#r434">[434]</a></span> <a href="https://www.xiaohongshu.com/explore/6b11415d000000000202d18e" rel="noopener nofollow" style="font-size:11px">原帖↗</a>，多数在郊区（Mosman、Chatswood、Randwick 等），<strong>离会场远，我没有收录</strong>。<br>这批笔记里还有"酒吧快闪""鸡尾酒"的内容，你不喝酒，我都没写。</p>
 
 </details>
-<details class="topic" id="topic-guide-night-4"><summary><strong>20:00 散场后还能去哪？</strong><small>水岸夜景、美术馆与夜市</small></summary>
+<details open class="topic" id="topic-guide-night-4"><summary><strong>20:00 散场后还能去哪？</strong><small>水岸夜景、美术馆与夜市</small></summary>
 <h3 id="s4b">06.4 · 20:00 以后的活动</h3>
 <div class="night-cards"><figure><img src="img/wiki-darling.jpg" loading="lazy" decoding="async" alt="达令港 Cockle Bay"><figcaption><strong>Cockle Bay｜散场后沿水边走</strong><p>从 ICC 出来沿水岸走向皮尔蒙特桥，对岸楼灯倒映在水面。图为常态夜景，不是圣诞水上秀。</p><small><a href="https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Darling_Harbour_--_2019_--_3193-5.jpg">Dietmar Rabich · 原图</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure><figure><img src="img/wiki-agnsw.jpg" loading="lazy" decoding="async" alt="新州美术馆"><figcaption><strong>新州美术馆｜周三的室内备选</strong><p>12/9 散场后，夜场和 Martin Place 市集二选一。若选看展，周三开放至 22:00；图为美术馆日间外观，方便认入口。</p><small><a href="https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Art_Gallery_of_New_South_Wales_--_2019_--_3103.jpg">Dietmar Rabich · 原图</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure></div>
 <table style="font-size:13px">
@@ -2267,7 +2273,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <!-- ========== 特色饮食 ========== -->
 </details>
 
-<details class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s4x">圣诞灯光、市集与演出</a> · <a href="#s4b">20:00 以后的活动</a></p></details>
+<details open class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s4x">圣诞灯光、市集与演出</a> · <a href="#s4b">20:00 以后的活动</a></p></details>
 
 <p><a href="#top">← 返回行程速览</a></p></section>
 <section class="guide-chapter"><h2 id="guide-food">07 · 悉尼美食：餐厅、菜单与价格</h2><p class="chapter-lead">先选今天在哪一带吃，再用菜单价比较；想找替代餐厅时再翻探店笔记。</p><nav class="topic-menu" aria-label="本章主题"><a href="#topic-guide-food-1">今天去哪吃？</a><a href="#topic-guide-food-2">按口味选餐厅</a><a href="#topic-guide-food-3">看菜单再定预算</a><a href="#topic-guide-food-4">再看探店体验</a></nav><details class="topic" id="topic-guide-food-1" open><summary><strong>今天去哪吃？</strong><small>按当天路线和店铺营业时间找餐厅</small></summary>
@@ -2293,7 +2299,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <!-- ========== 小红书·热门景点 ========== -->
 </details>
 </details>
-<details class="topic" id="topic-guide-food-2"><summary><strong>按口味选餐厅</strong><small>澳洲特色、已核实的店和唐人街中餐</small></summary>
+<details open class="topic" id="topic-guide-food-2"><summary><strong>按口味选餐厅</strong><small>澳洲特色、已核实的店和唐人街中餐</small></summary>
 <h3 id="s15">07.1 · 吃什么、去哪吃</h3>
 <div class="callout info" style="font-size:13px"><strong>原来散在 6 章里的吃饭内容，合成这一章（信息一条没删）：</strong><br>07.1.1 澳洲特色 ｜ 07.1.2 核实过的店 ｜ 07.1.3 唐人街粤菜 / 淮扬 ｜ 07.1.4 小红书·吃的 ｜ 07.1.5 小红书·澳洲美食 ｜ 07.1.6 小红书·西餐。<br>带 <span class="src">[N]</span> 的价格有来源；标 <span class="unv">未核实</span> 的别当预算依据。<strong>想按"哪天吃"排，看 07.10。</strong></div>
 
@@ -2410,7 +2416,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </div>
 
 </details>
-<details class="topic" id="topic-guide-food-3"><summary><strong>看菜单再定预算</strong><small>披萨、汉堡、咖啡、海鲜与平价选择</small></summary>
+<details open class="topic" id="topic-guide-food-3"><summary><strong>看菜单再定预算</strong><small>披萨、汉堡、咖啡、海鲜与平价选择</small></summary>
 <details open class="fold" id="s15o"><summary>07.2 · 官网菜单价与每日用餐建议<span class="hint">点击展开</span></summary>
 
 
@@ -2510,7 +2516,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 
 
 </details>
-<details class="topic" id="topic-guide-food-4"><summary><strong>再看探店体验</strong><small>小红书上的澳洲菜、西餐及价格</small></summary>
+<details open class="topic" id="topic-guide-food-4"><summary><strong>再看探店体验</strong><small>小红书上的澳洲菜、西餐及价格</small></summary>
 <h4 id="s15x">07.1.4 · 🍴 小红书·吃的（13 篇正文）</h4>
 <div class="callout info" style="font-size:13.5px">
 <strong>读法：</strong>来自用你的登录窗口<strong>只读</strong>读到的 13 篇（另有 10 篇打开显示"页面不可用"，没读到）。价格和营业时间是<strong>作者当时写的，可能已变</strong>，所以只写他们写的，不替他们核实。<strong>帖子是个人体验，不是评分；有商家推广帖我已排除。</strong>
@@ -2681,7 +2687,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 
 </details>
 
-<details class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s15">吃什么、去哪吃</a> · <a href="#s15o">官网菜单价与每日用餐建议</a></p></details>
+<details open class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s15">吃什么、去哪吃</a> · <a href="#s15o">官网菜单价与每日用餐建议</a></p></details>
 
 <p><a href="#top">← 返回行程速览</a></p></section>
 <section class="guide-chapter"><h2 id="guide-background">08 · 景点图集与背景知识</h2><p class="chapter-lead">先用照片认地点，再按兴趣补读自然、文化和生活常识。</p><nav class="topic-menu" aria-label="本章主题"><a href="#topic-guide-background-1">图集：港湾、城区与海滩</a><a href="#topic-guide-background-2">图集：步道与博物馆</a><a href="#topic-guide-background-3">读懂建筑与城市历史</a><a href="#topic-guide-background-4">理解自然与日常生活</a></nav><details class="topic" id="topic-guide-background-1" open><summary><strong>图集：港湾、城区与海滩</strong><small>按位置浏览实拍照片与图源</small></summary>
@@ -2735,7 +2741,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 </div>
 
 </details>
-<details class="topic" id="topic-guide-background-2"><summary><strong>图集：步道与博物馆</strong><small>补充目的地及开放日</small></summary>
+<details open class="topic" id="topic-guide-background-2"><summary><strong>图集：步道与博物馆</strong><small>补充目的地及开放日</small></summary>
 <details open class="fold" id="s2g2"><summary>08.6 · 海滩、步道与博物馆图集<span class="hint">点击展开</span></summary>
 
 <div class="callout info" style="font-size:13px"><strong>同样全部来自 Wikimedia Commons 的免费授权图</strong>，逐张标注作者和许可。<strong>有可辨识人像的 4 张（婚礼蛋糕岩、Lincoln's Rock、Leura、Milk Beach）我已经删掉</strong>，没有用在攻略里。</div>
@@ -2793,7 +2799,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <!-- ========== 来源 ========== -->
 
 </details>
-<details class="topic" id="topic-guide-background-3"><summary><strong>读懂建筑与城市历史</strong><small>原住民、殖民历史、歌剧院与大桥</small></summary>
+<details open class="topic" id="topic-guide-background-3"><summary><strong>读懂建筑与城市历史</strong><small>原住民、殖民历史、歌剧院与大桥</small></summary>
 <details open class="fold" id="s3k"><summary>08.8 · 自然、文化与旅行常识<span class="hint">点击展开</span></summary>
 
 
@@ -2817,7 +2823,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <p style="font-size:13.5px">钢拱桥，<strong>1932 年 3 月 19 日通车</strong>，绰号 "The Coathanger"（衣架），同时承载火车、汽车、自行车和行人<span class="src"><a href="#r336">[336]</a></span>。建桥时正赶上大萧条，它给上千人提供了工作；桥塔是花岗岩包钢，不是纯石头的。东侧的人行道免费，走一趟约 20 分钟，是<strong>不用花钱就能上桥</strong>的方式；BridgeClimb 是爬到拱顶，约 3 小时，价格官网拒绝访问、我没核实。</p>
 
 </details>
-<details class="topic" id="topic-guide-background-4"><summary><strong>理解自然与日常生活</strong><small>离岸流、生物安全、交通付款、语言与礼仪</small></summary>
+<details open class="topic" id="topic-guide-background-4"><summary><strong>理解自然与日常生活</strong><small>离岸流、生物安全、交通付款、语言与礼仪</small></summary>
 <h3>08.13 · 为什么这里的紫外线这么强</h3>
 <p style="font-size:13.5px">三个原因叠在一起：<strong>① 南半球夏季（12 月）太阳高度角高，紫外线穿过的大气层更薄；② 南半球上空的臭氧柱总量通常比北半球低；③ 空气洁净、云少，遮挡少。</strong>结果就是：<strong>气温二十几度，紫外线却能到 9–11</strong>——我查的模型预报显示你行程里每天 UV 都在 7.3–9.5，而 BOM 对最近几天给的是 <strong>11（"极端"）</strong><span class="src"><a href="#r137">[137]</a></span>。澳洲癌症协会把 UV ≥ 11 定义为极端，这时<strong>晒 10 分钟就可能灼伤</strong>。</p>
 <p style="font-size:13.5px"><strong>所以这里的常识和国内相反：</strong>不是"热才要防晒"，是"看 UV 不看温度"。阴天、二十度、有风，照样会晒伤。SPF50+、帽子、墨镜、每 2 小时补涂，不是客套话。</p>
@@ -2895,7 +2901,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <p style="font-size:12.5px;color:var(--muted)">📌 9.16–9.18 是常识性整理，<strong>没有逐条官网来源</strong>；具体规定以现场标识和主办方说明为准。</p>
 </details>
 
-<details class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s2g">城市地标图集</a> · <a href="#s2g2">海滩、步道与博物馆图集</a> · <a href="#s3k">自然、文化与旅行常识</a></p></details>
+<details open class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s2g">城市地标图集</a> · <a href="#s2g2">海滩、步道与博物馆图集</a> · <a href="#s3k">自然、文化与旅行常识</a></p></details>
 
 <p><a href="#top">← 返回行程速览</a></p></section>
 <section class="guide-chapter"><h2 id="guide-safety">09 · 安全、风险与紧急求助</h2><p class="chapter-lead">紧急时先找电话；平时出门前看天气和海边风险，再按需要核对信息来源。</p><nav class="topic-menu" aria-label="本章主题"><a href="#topic-guide-safety-1">紧急时先找谁？</a><a href="#topic-guide-safety-2">出门前看什么？</a><a href="#topic-guide-safety-3">怎样理解当地风险？</a></nav><details class="topic" id="topic-guide-safety-1" open><summary><strong>紧急时先找谁？</strong><small>紧急电话、失窃和证件处理</small></summary>
@@ -2917,7 +2923,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <!-- ========== 真人体验 ========== -->
 </details>
 </details>
-<details class="topic" id="topic-guide-safety-2"><summary><strong>出门前看什么？</strong><small>天气、紫外线、具体措施与尚未核实的事项</small></summary>
+<details open class="topic" id="topic-guide-safety-2"><summary><strong>出门前看什么？</strong><small>天气、紫外线、具体措施与尚未核实的事项</small></summary>
 <h3>09.6 · 12/6–12/12 天气与紫外线（2026/12/2 重查）</h3>
 
 <div class="callout danger" style="font-size:13px">
@@ -2966,7 +2972,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <!-- ========== 安全 + 应急 ========== -->
 
 </details>
-<details class="topic" id="topic-guide-safety-3"><summary><strong>怎样理解当地风险？</strong><small>区分众包指数、政府提示和邦迪具体情况</small></summary>
+<details open class="topic" id="topic-guide-safety-3"><summary><strong>怎样理解当地风险？</strong><small>区分众包指数、政府提示和邦迪具体情况</small></summary>
 <details open class="fold" id="s16s"><summary>09.1 · 治安、天气与户外风险<span class="hint">点击展开</span></summary>
 
 
@@ -3022,11 +3028,11 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 
 </details>
 
-<details class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s16s">治安、天气与户外风险</a> · <a href="#s17">紧急电话与应对办法</a></p></details>
+<details open class="original-nav"><summary>原章节索引</summary><p class="chapter-nav"><a href="#s16s">治安、天气与户外风险</a> · <a href="#s17">紧急电话与应对办法</a></p></details>
 
 <p><a href="#top">← 返回行程速览</a></p></section>
 <section class="guide-chapter"><h2 id="refs">10 · 资料来源</h2><p class="chapter-lead">点正文里的 [编号] 可直达原始来源；也可以输入编号、机构或关键词查找。</p><label class="ref-search">查找来源 <input type="search" id="ref-query" placeholder="如 69、Transport NSW"></label><p id="ref-count" aria-live="polite"></p>
-<details class="topic ref-group"><summary>来源 [1]–[50]</summary><ol class="refs" start="1"><li id="r1" value="1">Home Affairs · Visitor 600 Tourist stream (outside Australia)（页面更新于 2026/7/1）· https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas</li>
+<details open class="topic ref-group"><summary>来源 [1]–[50]</summary><ol class="refs" start="1"><li id="r1" value="1">Home Affairs · Visitor 600 Tourist stream (outside Australia)（页面更新于 2026/7/1）· https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas</li>
 <li id="r2" value="2">Home Affairs · Visa Pricing Estimator（600-29B）· https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator</li>
 <li id="r3" value="3">Home Affairs · Global visa processing times（2026/9/29 更新）· https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times</li>
 <li id="r4" value="4">Home Affairs · Biometrics（2026/10/26）· https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics</li>
@@ -3075,7 +3081,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li id="r47" value="47">Gelato Messina · Stores · https://gelatomessina.com/pages/stores</li>
 <li id="r48" value="48">Bourke Street Bakery · https://bourkestreetbakery.com.au/</li>
 <li id="r49" value="49">Small Flat White · Sydney（2026/4）· https://smallflatwhite.com/city/sydney</li>
-<li id="r50" value="50">Lonely Planet · Tipping in Oceania（2024/8）· https://www.lonelyplanet.com/articles/tipping-customs-oceania</li></ol></details><details class="topic ref-group"><summary>来源 [51]–[100]</summary><ol class="refs" start="51"><li id="r51" value="51">Time Out Sydney · Best cheap eats（2026/9/3）· https://www.timeout.com/sydney/restaurants/the-best-cheap-eats-in-sydney</li>
+<li id="r50" value="50">Lonely Planet · Tipping in Oceania（2024/8）· https://www.lonelyplanet.com/articles/tipping-customs-oceania</li></ol></details><details open class="topic ref-group"><summary>来源 [51]–[100]</summary><ol class="refs" start="51"><li id="r51" value="51">Time Out Sydney · Best cheap eats（2026/9/3）· https://www.timeout.com/sydney/restaurants/the-best-cheap-eats-in-sydney</li>
 <li id="r52" value="52">SMH · Marigold closes（2021/12/5）· https://www.smh.com.au/national/nsw/marigold-sydney-yum-cha-restaurant-closes-20211205-p59eyp.html</li>
 <li id="r53" value="53">Cancer Council Australia · UV index · https://www.cancer.org.au/</li>
 <li id="r54" value="54">Time Out Sydney · The best Chinese restaurants in Sydney（2026/1/22）· https://www.timeout.com/sydney/restaurants/the-best-chinese-restaurants-in-sydney</li>
@@ -3124,7 +3130,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li id="r97" value="97">小红书 · 《15家brunch合集》· 蛋挞大侠 · 09-08 · https://www.xiaohongshu.com/explore/6a9fa93f0000000011031083</li>
 <li id="r98" value="98">小红书 · 《不开玩笑！悉尼一定要吃的14家》· Momo大欧尼 · 09-16 · https://www.xiaohongshu.com/explore/6aaa799f000000002900d99d</li>
 <li id="r99" value="99">小红书 · 《来悉尼就是要吃生蚝！》· lewis · 09-28 · https://www.xiaohongshu.com/explore/6aba10b0000000001402e71b</li>
-<li id="r100" value="100">小红书 · 《悉尼18家网红美食店全测评》· 西西李 · 编辑于 10-04 · https://www.xiaohongshu.com/explore/6ac0e606000000001402fc56</li></ol></details><details class="topic ref-group"><summary>来源 [101]–[150]</summary><ol class="refs" start="101"><li id="r101" value="101">小红书 · 《悉尼美食地圖 CBD+唐人街4間必吃》· calvin旅行日記 · 10-05 · https://www.xiaohongshu.com/explore/6ac2f53b000000000d0212a7</li>
+<li id="r100" value="100">小红书 · 《悉尼18家网红美食店全测评》· 西西李 · 编辑于 10-04 · https://www.xiaohongshu.com/explore/6ac0e606000000001402fc56</li></ol></details><details open class="topic ref-group"><summary>来源 [101]–[150]</summary><ol class="refs" start="101"><li id="r101" value="101">小红书 · 《悉尼美食地圖 CBD+唐人街4間必吃》· calvin旅行日記 · 10-05 · https://www.xiaohongshu.com/explore/6ac2f53b000000000d0212a7</li>
 <li id="r102" value="102">小红书 · 《10mins吃上蒜蓉海王蚝（团购带货）》· Crystal桃氣十足 · 编辑于 10-18 · https://www.xiaohongshu.com/explore/6ad44afd000000002f031195</li>
 <li id="r103" value="103">小红书 · 《SurryHills完全brunch圣地》· eeeven77 · 编辑于 11-11 · https://www.xiaohongshu.com/explore/6af3f848000000002303ea27</li>
 <li id="r104" value="104">小红书 · 《打卡悉尼第一的牛排🥩》· 豆的小日记 · 编辑于 · https://www.xiaohongshu.com/explore/69f9dd0200000000360016b2</li>
@@ -3173,7 +3179,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li id="r147" value="147">小红书 · 《🇦🇺悉尼最好吃的白人饭被我吃到了》· Bunny🐰 · 09-09 · https://www.xiaohongshu.com/explore/6aa143110000000028039427</li>
 <li id="r148" value="148">小红书 · 《悉尼Balmain老钱人的食堂，藏得也太深了吧》· 度假的都佳 · 09-17 · https://www.xiaohongshu.com/explore/6aab97c60000000028032549</li>
 <li id="r149" value="149">小红书 · 《🇦🇺悉尼便宜饭合集（20🔪以下能吃饱的》· 楚小臭 · 09-20 · https://www.xiaohongshu.com/explore/6aaf47b0000000002b01ec69</li>
-<li id="r150" value="150">小红书 · 《🌉谁说情人港吃不起！景观餐厅 50🔪直接吃撑》· 贪吃鬼日常👻 · 09-25 · https://www.xiaohongshu.com/explore/6ab6584c0000000014012704</li></ol></details><details class="topic ref-group"><summary>来源 [151]–[200]</summary><ol class="refs" start="151"><li id="r151" value="151">小红书 · 《1700人民币一块的牛排帮你们尝过了》· Cindy · 09-28 · https://www.xiaohongshu.com/explore/6aba22f5000000001b0328b8</li>
+<li id="r150" value="150">小红书 · 《🌉谁说情人港吃不起！景观餐厅 50🔪直接吃撑》· 贪吃鬼日常👻 · 09-25 · https://www.xiaohongshu.com/explore/6ab6584c0000000014012704</li></ol></details><details open class="topic ref-group"><summary>来源 [151]–[200]</summary><ol class="refs" start="151"><li id="r151" value="151">小红书 · 《1700人民币一块的牛排帮你们尝过了》· Cindy · 09-28 · https://www.xiaohongshu.com/explore/6aba22f5000000001b0328b8</li>
 <li id="r152" value="152">小红书 · 《悉尼CBD手工意面｜二刷才吃上的Fabbrica🍝》· jessiecat · 09-30 · https://www.xiaohongshu.com/explore/6abbd5c100000000180079ad</li>
 <li id="r153" value="153">小红书 · 《悉尼这家卷卷意面吃的我太得劲了🫪🫶》· 面包精灵（澳服版 · 10-06 · https://www.xiaohongshu.com/explore/6ac5022c000000001802a113</li>
 <li id="r154" value="154">小红书 · 《🇦🇺悉尼 根本不可能跟crush一起吃的汉堡》· 是小E呀 · 10-30 · https://www.xiaohongshu.com/explore/6ae48c19000000000d028161</li>
@@ -3222,7 +3228,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li id="r197" value="197">小红书 · 《Coogee→Bondi｜在悉尼把一下午留给海岸线》· 恭喜发财 · 10-19 · https://www.xiaohongshu.com/explore/6ad62de100000000260382af</li>
 <li id="r198" value="198">小红书 · 《Bondi→Coogee反向徒步🏃🏼‍♀️｜人少景美路线》· 沅子啊沅 · 09-21 · https://www.xiaohongshu.com/explore/6ab01c98000000002a026004</li>
 <li id="r199" value="199">小红书 · 《Coogee库吉海滩到Bondi邦迪海滩徒步》· 鱼猪猪 · 11-06 · https://www.xiaohongshu.com/explore/6aede7ca000000002b03d76c</li>
-<li id="r200" value="200">小红书 · 《悉尼邦迪海滩徒步攻略》· 无正样 · 09-30 · https://www.xiaohongshu.com/explore/6abcc1dd000000001802f26a</li></ol></details><details class="topic ref-group"><summary>来源 [201]–[250]</summary><ol class="refs" start="201"><li id="r201" value="201">小红书 · 《爱上悉尼只需要去一趟邦迪海滩|附全攻略》· 卡卡澳新流浪记 · 08-03 · https://www.xiaohongshu.com/explore/6a706513000000002803219a</li>
+<li id="r200" value="200">小红书 · 《悉尼邦迪海滩徒步攻略》· 无正样 · 09-30 · https://www.xiaohongshu.com/explore/6abcc1dd000000001802f26a</li></ol></details><details open class="topic ref-group"><summary>来源 [201]–[250]</summary><ol class="refs" start="201"><li id="r201" value="201">小红书 · 《爱上悉尼只需要去一趟邦迪海滩|附全攻略》· 卡卡澳新流浪记 · 08-03 · https://www.xiaohongshu.com/explore/6a706513000000002803219a</li>
 <li id="r202" value="202">小红书 · 《🎞️悉尼的海（附四大海滩点评）》· Nora的后花园 · 10-29 · https://www.xiaohongshu.com/explore/6ae30432000000001d00300b</li>
 <li id="r203" value="203">小红书 · 《🇦🇺雪梨必去｜Bondi Beach真的值得排一天嗎》· 艾西 Elsie · 09-06 · https://www.xiaohongshu.com/explore/6a9d5f01000000000d009b37</li>
 <li id="r204" value="204">小红书 · 《🔥悉尼海滩Manly封神！吃喝+拍照保姆级攻略》· 米火火er · 04-22 · https://www.xiaohongshu.com/explore/69e8c9640000000023005ded</li>
@@ -3271,7 +3277,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li id="r247" value="247">小红书 · 《🇦🇺悉尼Bondi｜找到了海莉比伯同款🍓奶昔！》· SIEDAM ：） · 编辑于 03-14 · https://www.xiaohongshu.com/explore/69b523ba000000001f0015ad</li>
 <li id="r248" value="248">小红书 · 《悉尼｜Arabica终于还是将魔爪伸向了南半球》· 卡里嘻 · 6天前 澳大利亚 · https://www.xiaohongshu.com/explore/6b0544bd000000002a02fcfb</li>
 <li id="r249" value="249">小红书 · 《🇦🇺悉尼CBD附近！发现一家值得N刷的Cafe🥹》· 小金星MamiZzz · 编辑于 09-24 · https://www.xiaohongshu.com/explore/6a79c2dd000000000c033c01</li>
-<li id="r250" value="250">小红书 · 《那些在悉尼吃过的brunch》· 彩蔬菜胡椒粉 · 05-22 · https://www.xiaohongshu.com/explore/6a0ffda2000000000702189a</li></ol></details><details class="topic ref-group"><summary>来源 [251]–[300]</summary><ol class="refs" start="251"><li id="r251" value="251">小红书 · 《悉尼Brunch二刷实测｜推荐和避雷都整理好了》· 日常发疯小墩 · 09-12 · https://www.xiaohongshu.com/explore/6aa55660000000000d024e08</li>
+<li id="r250" value="250">小红书 · 《那些在悉尼吃过的brunch》· 彩蔬菜胡椒粉 · 05-22 · https://www.xiaohongshu.com/explore/6a0ffda2000000000702189a</li></ol></details><details open class="topic ref-group"><summary>来源 [251]–[300]</summary><ol class="refs" start="251"><li id="r251" value="251">小红书 · 《悉尼Brunch二刷实测｜推荐和避雷都整理好了》· 日常发疯小墩 · 09-12 · https://www.xiaohongshu.com/explore/6aa55660000000000d024e08</li>
 <li id="r252" value="252">小红书 · 《壁垒Surry Hills这家Brunch店！！！》· 小红薯654D5085 · 11-15 澳大利亚 · https://www.xiaohongshu.com/explore/6af96d6c000000001603098f</li>
 <li id="r253" value="253">小红书 · 《悉尼避雷｜5环境但食物和服务只有1🌟的餐厅》· ZInSyd · 7天前 澳大利亚 · https://www.xiaohongshu.com/explore/6b0501bb000000000c03c4d8</li>
 <li id="r254" value="254">小红书 · 《悉尼氛围餐厅Hubert🍴法国导师严选🇫🇷》· bushiacor · 03-19 · https://www.xiaohongshu.com/explore/69bb9e8b000000002200f5a2</li>
@@ -3320,7 +3326,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li id="r297" value="297">小红书 · 《悉尼一日游保姆级攻略！这条路线真的绝了✨》· Fiveseven · 10-06 · https://www.xiaohongshu.com/explore/6ac46b4800000000190260eb</li>
 <li id="r298" value="298">小红书 · 《悉尼可以坐一下午的地方》· 科穆宁 · 编辑于 48分钟前 广东 · https://www.xiaohongshu.com/explore/6b0e6e05000000002800d37b</li>
 <li id="r299" value="299">小红书 · 《去了悉尼五次 我最喜欢的还是这3️⃣个地方》· 猫本的鱼🐟 · 编辑于 10-09 · https://www.xiaohongshu.com/explore/6ac87b57000000001a032a35</li>
-<li id="r300" value="300">小红书 · 《🇦🇺蓝山一日游详细攻略》· 繁星96305 · 03-13 · https://www.xiaohongshu.com/explore/69b408fa0000000023005ba5</li></ol></details><details class="topic ref-group"><summary>来源 [301]–[350]</summary><ol class="refs" start="301"><li id="r301" value="301">小红书 · 《悉尼周边游⛰️｜蓝山一日游保姆级攻略（附缆车》· nanogt · 07-12 · https://www.xiaohongshu.com/explore/6a537b78000000000f005894</li>
+<li id="r300" value="300">小红书 · 《🇦🇺蓝山一日游详细攻略》· 繁星96305 · 03-13 · https://www.xiaohongshu.com/explore/69b408fa0000000023005ba5</li></ol></details><details open class="topic ref-group"><summary>来源 [301]–[350]</summary><ol class="refs" start="301"><li id="r301" value="301">小红书 · 《悉尼周边游⛰️｜蓝山一日游保姆级攻略（附缆车》· nanogt · 07-12 · https://www.xiaohongshu.com/explore/6a537b78000000000f005894</li>
 <li id="r302" value="302">小红书 · 《悉尼新博物馆要开了！趁免费赶紧去！》· 帅哥你的头掉了 · 11-13 澳大利亚 · https://www.xiaohongshu.com/explore/6af64c43000000001c031e5e</li>
 <li id="r303" value="303">小红书 · 《悉尼「蓝花楹」全屏实况💜（一篇讲清全部机位）》· 狼小天 · 编辑于 11-19 澳大利亚 · https://www.xiaohongshu.com/explore/6ae03506000000000e02635e</li>
 <li id="r304" value="304">小红书 · 《悉尼这条蓝花楹街道居然没人！》· Sarah.S 🕊 · 10-31 · https://www.xiaohongshu.com/explore/6ae56a65000000000e0262cc</li>
@@ -3369,7 +3375,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li id="r347" value="347">小红书 · 《悉尼市中心藏着温柔玫瑰园🌹》· 澳洲种草官边边 · 7天前 澳大利亚 · https://www.xiaohongshu.com/explore/6b0641ce000000000d02c746</li>
 <li id="r348" value="348">小红书 · 《悉尼下雨天的好去处｜Elizabeth bay house》· Molly · 编辑于 06-03 · https://www.xiaohongshu.com/explore/6a1a3a89000000001002d001</li>
 <li id="r349" value="349">小红书 · 《🎄悉尼200年历史建筑里的免费圣诞夜市！》· 船长日志CaptainLog 👻 · 11-19 澳大利亚 · https://www.xiaohongshu.com/explore/6afeb72b000000001c030a49</li>
-<li id="r350" value="350">小红书 · 《悉尼邦迪海滩徒步攻略，景好路少》· 傅月明 · 5天前 上海 · https://www.xiaohongshu.com/explore/6b0811f9000000001b01c1f5</li></ol></details><details class="topic ref-group"><summary>来源 [351]–[400]</summary><ol class="refs" start="351"><li id="r351" value="351">小红书 · 《🇦🇺悉尼最美徒步路线攻略｜Coogee到Bondi🌊》· 麦卡伦加冰 · 编辑于 10-06 · https://www.xiaohongshu.com/explore/6abcecaa000000000a020063</li>
+<li id="r350" value="350">小红书 · 《悉尼邦迪海滩徒步攻略，景好路少》· 傅月明 · 5天前 上海 · https://www.xiaohongshu.com/explore/6b0811f9000000001b01c1f5</li></ol></details><details open class="topic ref-group"><summary>来源 [351]–[400]</summary><ol class="refs" start="351"><li id="r351" value="351">小红书 · 《🇦🇺悉尼最美徒步路线攻略｜Coogee到Bondi🌊》· 麦卡伦加冰 · 编辑于 10-06 · https://www.xiaohongshu.com/explore/6abcecaa000000000a020063</li>
 <li id="r352" value="352">小红书 · 《悉尼最美海岸线徒步 | Coogee → Watsons》· Kismet · 编辑于 09-29 · https://www.xiaohongshu.com/explore/6aae2ca9000000002601a93d</li>
 <li id="r353" value="353">小红书 · 《带爸妈来悉尼一定要去bondi beach徒步》· 椰子不在家 · 07-31 · https://www.xiaohongshu.com/explore/6a6ca117000000002402ff61</li>
 <li id="r354" value="354">小红书 · 《悉尼别只去Bondi！钻石湾才是海景天花板💎》· 小雨喵-弹唱歌手 · 10-23 · https://www.xiaohongshu.com/explore/6adac2ee0000000031024f80</li>
@@ -3418,7 +3424,7 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
 <li id="r397" value="397">小红书 · 《悉尼看鲸 我劝你别抱太大期待》· 旅行粥粥 · 编辑于 11-22 广东 · https://www.xiaohongshu.com/explore/6b0243aa000000002a01a7dc</li>
 <li id="r398" value="398">小红书 · 《踩坑日记》· momo · 编辑于 1小时前 新西兰 · https://www.xiaohongshu.com/explore/6b11040c000000002903d038</li>
 <li id="r399" value="399">小红书 · 《悉尼海滩｜不去人挤人的bondi 我选Manly🏝️》· 婕婕高🎋 · 编辑于 08-05 · https://www.xiaohongshu.com/explore/6a7298c60000000025003711</li>
-<li id="r400" value="400">小红书 · 《悉尼带娃周末出行｜Watsons Bay低难度慢慢玩》· 南半球小满 · 06-20 · https://www.xiaohongshu.com/explore/6a3666ca000000001003ffd2</li></ol></details><details class="topic ref-group"><summary>来源 [401]–[434]</summary><ol class="refs" start="401"><li id="r401" value="401">小红书 · 《🌳Watsons Bay 𓅰》· 鹅米丽娅 · 03-30 · https://www.xiaohongshu.com/explore/69ca37810000000022000c50</li>
+<li id="r400" value="400">小红书 · 《悉尼带娃周末出行｜Watsons Bay低难度慢慢玩》· 南半球小满 · 06-20 · https://www.xiaohongshu.com/explore/6a3666ca000000001003ffd2</li></ol></details><details open class="topic ref-group"><summary>来源 [401]–[434]</summary><ol class="refs" start="401"><li id="r401" value="401">小红书 · 《🌳Watsons Bay 𓅰》· 鹅米丽娅 · 03-30 · https://www.xiaohongshu.com/explore/69ca37810000000022000c50</li>
 <li id="r402" value="402">小红书 · 《🏖️悉尼徒步攻略Watsons Bay → Bondi Beach》· Luke · 编辑于 03-24 · https://www.xiaohongshu.com/explore/6976141f000000000b00b0cb</li>
 <li id="r403" value="403">小红书 · 《悉尼最美商场，不买也值得逛》· 一叶 · 09-14 · https://www.xiaohongshu.com/explore/6aa754b9000000002603ada6</li>
 <li id="r404" value="404">小红书 · 《悉尼市中心（Sydney CBD）各大商场逛街时打卡》· Tiana L · 11-21 澳大利亚 · https://www.xiaohongshu.com/explore/6b017014000000000a039631</li>
@@ -3471,29 +3477,28 @@ details.fold summary .hint{font-weight:400;color:#8c959f;font-size:12px;margin-l
     for(const g of groups){let matched=0;for(const li of g.querySelectorAll('li')){
       const ok=!q||(/^\[?\d+\]?$/.test(q)?li.id==='r'+q.replace(/\D/g,''):li.textContent.toLowerCase().includes(q));
       li.hidden=!ok;if(ok)matched++;
-    }g.hidden=matched===0;g.open=!!q&&matched>0;count+=matched;}
+    }g.hidden=matched===0;g.open=matched>0&&(!!q||body.classList.contains('full-guide'));count+=matched;}
     out.textContent=q?'找到 '+count+' 条来源':'';
   }
   search.addEventListener('input',filterRefs);
-  let beforeFull=null;
+  const compact=new URL(location.href).searchParams.get('view')==='compact';
+  if(compact)document.querySelectorAll('details').forEach(t=>{t.open=t.matches('.topic')&&t===t.parentElement.querySelector(':scope > .topic');});
   function display(scroll){
     const id=location.hash.slice(1);const el=id&&document.getElementById(id);
-    const ch=el&&el.closest('.guide-chapter'), full=id==='full-guide';
-    if(!full&&beforeFull){document.querySelectorAll('details').forEach(t=>t.open=beforeFull.has(t));beforeFull=null;}
-    if(full&&!beforeFull)beforeFull=new Set(document.querySelectorAll('details[open]'));
+    const ch=el&&el.closest('.guide-chapter'), full=!compact||id==='full-guide';
     body.classList.toggle('on-home',!ch&&!full);body.classList.toggle('full-guide',full);
     chapters.forEach(c=>c.classList.toggle('active',c===ch));
-    bar.textContent=full?'回到速览':'阅读完整攻略';
+    bar.textContent=full?'切换到精简浏览':'切换到完整正文';
     if(el&&el.closest('.ref-group')&&search.value){search.value='';filterRefs();}
     const topic=el&&el.closest('details.topic');
     if(topic&&!full)ch.querySelectorAll(':scope > details.topic[open]').forEach(t=>{if(t!==topic)t.open=false;});
     const day=el&&el.closest('details.day');
-    if(day)document.querySelectorAll('details.day[open]').forEach(other=>{if(other!==day)other.open=false;});
-    if(full){document.querySelectorAll('details').forEach(t=>t.open=true);if(search.value){search.value='';filterRefs();groups.forEach(t=>t.open=true);}}
+    if(!full&&day)document.querySelectorAll('details.day[open]').forEach(other=>{if(other!==day)other.open=false;});
+    if(compact&&id==='full-guide') document.querySelectorAll('details').forEach(t=>t.open=true);
     if(el){for(let n=el;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true;}
     if(scroll){if(el)el.scrollIntoView({block:'start',behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});}
   }
-  bar.onclick=()=>{location.hash=location.hash==='#full-guide'?'top':'full-guide';};
+  bar.onclick=()=>{const u=new URL(location.href);if(body.classList.contains('full-guide'))u.searchParams.set('view','compact');else u.searchParams.delete('view');if(u.hash==='#full-guide')u.hash='top';location.assign(u.href);};
   window.addEventListener('hashchange',()=>display(true));display(false);
   window.addEventListener('load',()=>display(!!location.hash));
   // Maps initialized inside hidden chapters get their true size and original bounds on reveal.
