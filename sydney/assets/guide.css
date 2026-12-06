@@ -63,6 +63,11 @@
 .photo-stops figcaption{margin-top:5px;font-size:12px;line-height:1.5;color:var(--muted)}
 .photo-stops p{margin:6px 0}
 @media(max-width:640px){.photo-stops article{grid-template-columns:minmax(0,1fr);gap:8px}}
+.sky-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));align-items:start;gap:16px}
+.sky-gallery figure{margin:0;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.sky-gallery img{display:block;width:100%;height:auto;border-radius:4px}
+.sky-gallery figcaption{margin-top:8px;font-size:14px;line-height:1.6}
+.sky-gallery small{display:block;margin-top:6px;color:var(--muted)}
 
 .date-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:8px}.date-grid a{padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}.date-grid b,.date-grid span{display:block}.date-grid b{color:var(--brand)}.date-grid span{font-size:14px}.quick-links{display:flex;flex-wrap:wrap;gap:8px 18px}.quick-note{border-left:3px solid var(--warn);padding-left:12px}.intro-notes summary,.day-context summary,details.day>summary{cursor:pointer;font-weight:600}.reading-bar{display:none}.reader .reading-bar{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1100;padding:6px 10px;background:var(--bg);border-bottom:1px solid var(--line)}.reading-bar button{cursor:pointer;padding:5px 10px}.reader:not(.full-guide):not(.on-home) :is(#quick-home,.toc,.intro-notes){display:none}.reader:not(.full-guide) .guide-chapter:not(.active){display:none}.reader [id]{scroll-margin-top:54px}.reader .guide-chapter>h2{margin-top:16px}.reader .day{padding:10px 14px}.guide-chapter select{max-width:100%}.table-pan{max-width:100%;overflow-x:auto}.table-pan:focus-visible{outline:2px solid var(--brand2)}
 @media(max-width:720px){.wrap{padding:15px 12px 45px}.guide-chapter .table-pan table{min-width:540px}.guide-chapter .table-pan th,.guide-chapter .table-pan td{font-size:14px;padding:7px}.review-photo{min-width:125px}}
