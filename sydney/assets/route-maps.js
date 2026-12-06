@@ -11,23 +11,77 @@ function mk(id, pts, scroll){
   return m;
 }
 
-mk('map-d1',[
-  [-33.8751,151.1900,'① 新悉尼鱼市场 · 海鲜午饭 / Blackwattle Bay'],
-  [-33.8796,151.2038,'② Market City · Thai Kee IGA 买水'],
-  [-33.8779,151.2023,'③ The Exchange · 木格栅图书馆和食堂'],
-  [-33.8735,151.2005,'④ ICC · 领 badge'],
-  [-33.8718,151.2068,'⑤ QVB · 楼梯和彩窗 / A 徕卡二楼看展'],
-  [-33.8679,151.2077,'⑥ 老邮政总局 GPO · Martin Place 砂岩柱廊'],
-  [-33.8659,151.2058,'⑦ Wynyard · York Street 入口看 Interloop'],
-  [-33.8652,151.2077,'⑧ Australia Square · 圆塔与街角广场'],
-  [-33.8662,151.2132,'⑨ 州立图书馆 · Definitive Dupain 摄影展'],
-  [-33.8622,151.2105,'⑩ Customs House · 玻璃地板下的悉尼模型'],
-  [-33.8612,151.2102,'⑪ Circular Quay · 主线终点'],
-  [-33.8567,151.2045,'⑫ Walsh Bay · 风小时可选西岸支线'],
-  [-33.8572,151.2153,'⑬ 悉尼歌剧院前广场 · 风小时可选东岸支线'],
-  [-33.8695,151.2068,'B · Georges Cameras · 387 George St 看佳能','B'],
-  [-33.8646,151.2071,'C · Fujifilm House of Photography · 263 George St 试机','C']
-], true);
+(function () {
+  const select = document.getElementById('d1-stop');
+  if (!select) return;
+  const box = document.getElementById('map-d1');
+  const info = document.getElementById('d1-place-info');
+  const optional = document.getElementById('d1-optional');
+  const initialInfo = info.textContent;
+  const map = L.map(box, {scrollWheelZoom: false});
+  L.tileLayer(_tl, {attribution: _at, maxZoom: 19}).addTo(map);
+  const layers = {main: L.featureGroup().addTo(map), optional: L.featureGroup(), lunch: L.featureGroup()};
+  const stops = new Map();
+  function description(o) {
+    const el = document.createElement('span');
+    const title = document.createElement('strong');
+    title.textContent = o.text;
+    const directions = document.createElement('a');
+    directions.textContent = '步行导航到此点';
+    directions.href = 'https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=' + encodeURIComponent(o.dataset.pos);
+    el.append(title, document.createElement('br'), o.dataset.tip, document.createElement('br'), o.dataset.pos + ' · ', directions);
+    return el;
+  }
+  for (const o of select.querySelectorAll('option[data-pos]')) {
+    const group = o.parentElement.dataset.group;
+    const marker = L.marker(o.dataset.pos.split(',').map(Number), {
+      icon: L.divIcon({className: 'd1-pin d1-pin-' + group, html: o.value, iconSize: [27,27], iconAnchor: [13,13]}),
+      title: o.text, alt: o.text
+    }).bindTooltip(o.text).bindPopup(description(o)).addTo(layers[group]);
+    marker.on('popupopen', () => { select.value = o.value; info.replaceChildren(description(o)); });
+    stops.set(o.value, {marker, group});
+  }
+  function reset(all) {
+    map.closePopup();
+    for (const group of ['lunch','optional']) {
+      if (all) layers[group].addTo(map); else map.removeLayer(layers[group]);
+    }
+    optional.checked = all;
+    select.value = '';
+    info.textContent = initialInfo;
+    const bounds = layers.main.getBounds();
+    if (all) bounds.extend(layers.optional.getBounds()).extend(layers.lunch.getBounds());
+    map.fitBounds(bounds, {padding:[25,25],maxZoom:17});
+  }
+  select.addEventListener('change', () => {
+    const stop = stops.get(select.value);
+    if (!stop) return reset(false);
+    layers[stop.group].addTo(map);
+    optional.checked = map.hasLayer(layers.optional);
+    map.setView(stop.marker.getLatLng(), 18, {animate:false});
+    stop.marker.openPopup();
+  });
+  optional.addEventListener('change', () => {
+    if (optional.checked) layers.optional.addTo(map);
+    else {
+      map.removeLayer(layers.optional);
+      if (stops.get(select.value)?.group === 'optional') { select.value = ''; info.textContent = initialInfo; }
+    }
+  });
+  document.getElementById('d1-main').onclick = () => reset(false);
+  document.getElementById('d1-all').onclick = () => reset(true);
+  reset(false);
+  if (typeof day1FootRoute !== 'undefined') {
+    L.geoJSON(day1FootRoute, {
+      interactive:false, style:{color:'#196d99',weight:4,opacity:0.8},
+      attribution:'步行路网：<a href="https://routing.openstreetmap.de/">FOSSGIS</a>'
+    }).addTo(map);
+  } else {
+    const note = document.createElement('p');
+    note.textContent = '步行线路未加载；仍可选各点查看门牌与步行导航。';
+    box.after(note);
+  }
+})();
 mk('map-d2',[
   [-33.883,151.2063,'<b>① Central</b><br>374 路回程'],
   [-33.8908,151.2743,'<b>② Bondi Beach</b><br>333 路到达'],
