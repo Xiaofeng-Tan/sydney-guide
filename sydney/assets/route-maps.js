@@ -6,7 +6,7 @@ function mk(id, pts, scroll){
   if(!document.getElementById(id))return;
   var m=L.map(id,{scrollWheelZoom:!!scroll});
   L.tileLayer(_tl,{attribution:_at,maxZoom:18}).addTo(m);
-  pts.forEach(function(p,i){ L.marker([p[0],p[1]],{icon:nm(i+1)}).addTo(m).bindPopup(p[2]); });
+  pts.forEach(function(p,i){ L.marker([p[0],p[1]],{icon:nm(p[3] || i+1)}).addTo(m).bindPopup(p[2]); });
   m.fitBounds(pts.map(function(p){return [p[0],p[1]];}),{padding:[24,24]});
   return m;
 }
@@ -16,7 +16,7 @@ mk('map-d1',[
   [-33.8796,151.2038,'② Market City · Thai Kee IGA 买水'],
   [-33.8779,151.2023,'③ The Exchange · 木格栅图书馆和食堂'],
   [-33.8735,151.2005,'④ ICC · 领 badge'],
-  [-33.8718,151.2068,'⑤ QVB · 楼梯和彩窗'],
+  [-33.8718,151.2068,'⑤ QVB · 楼梯和彩窗 / A 徕卡二楼看展'],
   [-33.8679,151.2077,'⑥ 老邮政总局 GPO · Martin Place 砂岩柱廊'],
   [-33.8659,151.2058,'⑦ Wynyard · York Street 入口看 Interloop'],
   [-33.8652,151.2077,'⑧ Australia Square · 圆塔与街角广场'],
@@ -24,7 +24,9 @@ mk('map-d1',[
   [-33.8622,151.2105,'⑩ Customs House · 玻璃地板下的悉尼模型'],
   [-33.8612,151.2102,'⑪ Circular Quay · 主线终点'],
   [-33.8567,151.2045,'⑫ Walsh Bay · 风小时可选西岸支线'],
-  [-33.8572,151.2153,'⑬ 悉尼歌剧院前广场 · 风小时可选东岸支线']
+  [-33.8572,151.2153,'⑬ 悉尼歌剧院前广场 · 风小时可选东岸支线'],
+  [-33.8695,151.2068,'B · Georges Cameras · 387 George St 看佳能','B'],
+  [-33.8646,151.2071,'C · Fujifilm House of Photography · 263 George St 试机','C']
 ], true);
 mk('map-d2',[
   [-33.883,151.2063,'<b>① Central</b><br>374 路回程'],
